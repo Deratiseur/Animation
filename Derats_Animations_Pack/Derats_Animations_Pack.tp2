@@ -1,0 +1,28 @@
+BACKUP ~Derats_Animations_Pack/Backup~
+AUTHOR ~Deratiseur, at the_deratiseur@hotmail.com~
+VERSION ~1~
+
+ALWAYS
+INCLUDE ~Derats_Animations_Pack/Languages/Codes.tpa~
+END
+
+README ~Derats_Animations_Pack/Documents/Readme_%LANGUAGE%.html~
+
+AUTO_TRA ~Derats_Animations_Pack/Languages/%s~
+
+LANGUAGE ~Francais~	~French~
+	~Derats_Animations_Pack/Languages/French/Setup.tra~
+
+
+LANGUAGE ~English~	~English~
+	~Derats_Animations_Pack/Languages/English/Setup.tra~
+	
+
+BEGIN @1	DESIGNATED 1
+REQUIRE_PREDICATE GAME_IS ~BGEE BG2EE EET IWDEE PSTEE~ @0009
+INCLUDE ~Derats_Animations_Pack/Arcanum/Arcanum.tph~
+
+
+BEGIN @2	DESIGNATED 2
+REQUIRE_PREDICATE GAME_IS ~BGEE BG2EE EET IWDEE PSTEE~ @0009
+INCLUDE ~Derats_Animations_Pack/Diabloii/Diabloii.tph~

@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Derat's Animation Pack</title>
+<style>
+   :root{
+  --gold: goldenrod;
+  --gold2:#c79a35;
+  --line:#96846e;
+  --brown:#655949;
+  --brown2:#41382f;
+  --paper:#4b463f;
+  --paper2:#37332e;
+  --text:#deded9;
+  --muted:#c4bfb7;
+  --black:#080706;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  padding:0 0 50px;
+  cursor:default;
+  color:var(--text);
+  background:
+    radial-gradient(ellipse at 20% 10%, rgba(120,95,55,.14), transparent 34%),
+    radial-gradient(ellipse at 80% 60%, rgba(95,70,40,.11), transparent 38%),
+    linear-gradient(#080706,#15120e 45%,#080706);
+  font-family:Verdana,Tahoma,Arial,sans-serif;
+  font-size:16px;
+}
+#cartouche{
+  width:calc(100% - 4cm);
+  max-width:none;
+  margin:20px 2cm 0;
+}
+#header{
+  text-align:center;
+  padding:8px 20px 18px;
+  min-height:245px;
+  border:1px solid var(--gold);
+  border-top:5px solid var(--gold);
+  border-bottom:5px solid var(--gold);
+  border-radius:4px;
+  box-shadow:8px 8px 15px #000;
+  background:
+    linear-gradient(rgba(255,255,255,.06),rgba(0,0,0,.16)),
+    radial-gradient(ellipse at center, #514a40 0,#2c2925 55%,#080706 100%);
+}
+h1{
+  line-height:170%;
+  font-size:225%;
+  color:var(--gold);
+  margin:0;
+  text-shadow:.1rem .1rem .25rem #000;
+}
+.subtitle{
+  margin:2px auto 18px;
+  color:#eee9dd;
+  font-size:105%;
+  font-weight:bold;
+}
+.header-rule{
+  width:90%;
+  height:1px;
+  margin:18px auto;
+  background:var(--gold);
+}
+.header-grid{
+  position:relative;
+  width:100%;
+  height:3.4em;
+  margin:0 auto;
+  font-size:105%;
+}
+.header-col{
+  position:absolute;
+  top:0;
+  width:max-content;
+  text-align:left;
+  line-height:170%;
+  transform:translateX(-50%);
+}
+.header-col-left{left:25%}
+.header-col-right{left:75%}
+.header-grid strong{color:#f1eee8}
+#menu{
+  font-weight:bold;
+  margin-top:20px;
+  padding:10px 18px;
+  text-align:center;
+  color:var(--gold);
+  line-height:220%;
+  border-top:1px solid #51483b;
+  border-bottom:1px solid #17130f;
+  border-radius:4px;
+  box-shadow:5px 5px 12px #000;
+  background:linear-gradient(#5f5447,#342d25 45%,#1a1713);
+}
+a:link,a:visited{color:var(--gold);text-decoration:none}
+a:hover,a:focus{text-decoration:underline;color:#eee}
+#maindiv{margin:0 auto;width:100%}
+.content{
+  background:
+    radial-gradient(circle at 15% 0, rgba(255,255,255,.035), transparent 26%),
+    linear-gradient(135deg, rgba(255,255,255,.025), transparent 35%),
+    linear-gradient(var(--paper),var(--paper2));
+  padding:0 0 28px;
+  margin:50px auto;
+  border-width:1px 1px 4px 10px;
+  border-style:solid;
+  border-color:var(--brown);
+  position:relative;
+  border-radius:4px;
+  box-shadow:8px 8px 15px #000;
+  overflow:hidden;
+}
+h2{
+  line-height:170%;
+  display:block;
+  text-align:left;
+  text-indent:30px;
+  padding:3px 0;
+  margin:0;
+  border-top:2px dotted var(--line);
+  border-bottom:2px dotted var(--line);
+  font-size:160%;
+  background:linear-gradient(#50473d,#2d2822);
+}
+h2::first-letter{color:var(--gold)}
+h3,h4{
+  line-height:170%;
+  margin:14px auto 8px;
+  width:90%;
+  padding:0;
+}
+h3{font-size:140%;color:#eee}
+h4{font-size:120%;color:var(--gold)}
+p{
+  text-align:justify;
+  font-size:110%;
+  line-height:150%;
+  margin:10px auto;
+  width:90%;
+}
+ul{
+  line-height:170%;
+  margin-left:4%;
+  width:87%;
+}
+hr{
+  margin:20px auto;
+  width:90%;
+  height:1px;
+  border:0;
+  background:var(--gold);
+}
+.important{
+  font-size:110%;
+  text-align:left;
+  border-width:1px 4px;
+  border-style:solid;
+  border-color:var(--gold);
+  padding:10px 16px;
+  margin:18px auto;
+  width:84%;
+  line-height:160%;
+  background:rgba(0,0,0,.13);
+}
+.note{
+  color:#f0eadf;
+  border-left:4px solid var(--gold);
+  width:88%;
+  margin:18px auto;
+  padding:10px 14px;
+  background:rgba(0,0,0,.16);
+  line-height:160%;
+}
+
+/* Grandes zones repliables */
+details.zone{
+  width:90%;
+  margin:14px auto;
+  border:1px solid #796b58;
+  border-left:5px solid var(--gold);
+  border-radius:3px;
+  background:rgba(0,0,0,.18);
+  box-shadow:0 2px 7px rgba(0,0,0,.35);
+}
+details.zone > summary{
+  list-style:none;
+  cursor:pointer;
+  padding:11px 15px;
+  font-weight:bold;
+  font-size:125%;
+  color:#eee;
+  background:linear-gradient(#4d4439,#29251f);
+  user-select:none;
+}
+details.zone > summary::-webkit-details-marker{display:none}
+details.zone > summary::before{
+  content:"▶";
+  color:var(--gold);
+  margin-right:10px;
+}
+details.zone[open] > summary::before{content:"▼"}
+.zonebody{padding:10px 16px 18px}
+.zonebody h4{
+  width:100%;
+  margin:14px 0 5px;
+  padding-bottom:3px;
+  border-bottom:1px solid #6c6153;
+}
+.zonebody ul{width:96%;margin-left:1.5%}
+
+/* Spoiler imbriqué : option plus difficile */
+details.hard{
+  width:96%;
+  margin:20px auto 4px;
+  border:1px solid var(--gold2);
+  background:#29251f;
+}
+details.hard > summary{
+  list-style:none;
+  cursor:pointer;
+  padding:9px 12px;
+  font-weight:bold;
+  color:var(--gold);
+  background:linear-gradient(#443a2e,#211d18);
+}
+details.hard > summary::-webkit-details-marker{display:none}
+details.hard > summary::before{
+  content:"▶";
+  margin-right:8px;
+}
+details.hard[open] > summary::before{content:"▼"}
+.hardbody{padding:10px 14px}
+
+/* Versions */
+details.versionbox{
+  width:90%;
+  margin:11px auto;
+  border-top:1px solid var(--gold);
+  border-bottom:1px solid var(--gold);
+}
+details.versionbox > summary{
+  cursor:pointer;
+  padding:7px 5px;
+  font-weight:bold;
+  color:#eee;
+}
+.versionbody{padding:4px 12px 10px}
+.versionbody ul{width:95%}
+
+.backtop{
+  text-align:right;
+  font-weight:bold;
+  margin:20px 5% 0;
+}
+.small{font-size:95%;color:var(--muted)}
+@media(max-width:760px){
+  #cartouche{width:96%;margin:12px auto 0}
+  .header-grid{height:auto}
+  .header-col{
+    position:static;
+    width:auto;
+    transform:none;
+    margin:5px 8%;
+  }
+  #header{min-height:0}
+  details.zone,p,.important,.note{width:94%}
+}
+
+
+
+.header-links{margin:20px auto 0;line-height:1.8;font-size:95%}
+.header-links a{white-space:nowrap}
+@media(max-width:760px){.header-links a{white-space:normal}}
+</style>
+</head>
+<body>
+<div id="cartouche">
+<a id="top"></a>
+<div id="header">
+<h1>Derat's Animation Pack</h1>
+<div class="subtitle">A mod for BG2EE, EET, IWDEE and PSTEE</div>
+<div class="header-rule"></div>
+<div class="header-grid">
+<div class="header-col header-col-left"><div><strong>Author :</strong> Deratiseur</div><div><strong>Type :</strong> animation pack</div></div>
+<div class="header-col header-col-right"><div><strong>Languages :</strong> French, English</div><div><strong>Version :</strong> 2</div></div>
+</div>
+<div class="header-links"><a href="https://github.com/Deratiseur">GitHub</a> &nbsp;•&nbsp; <a href="https://www.baldursgateworld.fr/">Couronne de Cuivre</a></div>
+</div>
+<div id="menu"><a href="#intro">Overview</a> • <a href="#components">Components</a> • <a href="#installation">Installation</a> • <a href="#compat">Compatibility</a> • <a href="#modding">For modders</a> • <a href="#versions">Version history</a> • <a href="#credits">Credits</a></div>
+<div id="maindiv">
+<section class="content" id="intro"><h2>Mod overview</h2><br><p>Derat’s Animation Pack is a library of creature animations and animated or static objects from Arcanum and Diablo II, adapted for the Enhanced Edition Infinity Engine games.</p><p>This mod is primarily intended for modders: it provides new animations to help them create new content.</p><p>The animations have been converted to BAM format and supplied with INI files. Original sounds have been associated with the animations whenever the corresponding sounds were available.</p><p>Most Diablo II animations and a few Arcanum animations lack spellcasting, falling and getting-up sequences (CA, SL and GU). Each animation in the pack has been handled on a case-by-case basis: missing sequences have been created wherever the original animation allowed it. In some cases, because the death or attack animation is too distinctive, creatures do not fall down and/or cast spells. Before using an animation, make sure to check which actions it supports.</p><div class="backtop"><a href="#top">Back to top</a></div></section>
+<section class="content" id="components"><h2>Mod components</h2><br><h3>1 – Arcanum animations</h3><p>43 domestic and wild animals, elementals, supernatural creatures, monsters and automatons from Arcanum: Of Steamworks and Magick Obscura.</p><h3>2 – Diablo II animations</h3><p>149 monsters, demons, animals, undead and aberrations from Diablo II and its Lord of Destruction expansion. Some creatures are available in multiple weapon or appearance variants. Animated traps, destructible walls, monster spawners and a turret are also included.</p><p>The two components can be installed independently.</p><div class="backtop"><a href="#top">Back to top</a></div></section>
+<section class="content" id="installation"><h2>Installation</h2><br><p>Extract the archive into the main game directory, then run <strong>Setup-Derats_Animations_Pack.exe</strong> and select the desired components.</p><p>To uninstall the mod or change the installed components, run the same installer again.</p><div class="important">If another mod uses animations from this pack, install this pack before the dependent mod.</div><div class="backtop"><a href="#top">Back to top</a></div></section>
+<section class="content" id="compat"><h2>Compatibility</h2><br><p>The mod is intended for BG2EE, EET, IWDEE and PSTEE. It registers animations in <code>ANIMATE.IDS</code> and automatically assigns each animation a free E000 slot.</p><p>The mod does not intentionally replace base-game animations. Since the <code>ANIMATE.IDS</code> file is shared between mods, installations with many custom animations must have enough free slots available.</p><div class="backtop"><a href="#top">Back to top</a></div></section>
+<section class="content" id="modding"><h2>Using the animations in other mods</h2><br><p>Symbolic animation identifiers are registered in <code>ANIMATE.IDS</code> during installation and can be viewed using Near Infinity.</p><p>Since slot numbers are assigned dynamically, they can vary between installations. In a WeiDU mod, use the symbolic animation identifier rather than a hexadecimal number from your own installation.</p><p class="note">Example: <code>Arcanum_Boar</code>. The symbol is defined by the pack’s TP2 file. Consult the installed <code>ANIMATE.IDS</code> for other identifiers.</p><div class="backtop"><a href="#top">Back to top</a></div></section>
+<section class="content" id="versions"><h2>Version history</h2><br><details class="versionbox" open><summary>Derat’s Animation Pack V2</summary><div class="versionbody"><ul><li>Added shadows to all animations that previously lacked them.</li><li>Compressed WAV files, saving 50 MB.</li><li>Removed black outlines around creature animations and visual effects.</li><li>Extensive corrections to incorrectly arranged Diablo II animation sequences.</li></ul></div></details><details class="versionbox"><summary>Derat’s Animation Pack V1</summary><div class="versionbody"><ul><li>Initial release.</li></ul></div></details><div class="backtop"><a href="#top">Back to top</a></div></section>
+<section class="content" id="credits"><h2>Credits and acknowledgements</h2><br><p>• Freddygwendo for the Mechanical Spider animation from Arcanum, as well as Diablo and other animations from Diablo II (those that already had shadows in V1).</p><p>• Ulb for his Werebear animation from Diablo II.</p><p>• Seifer for his Bovine with axe animation from Diablo II.</p><p>• Sloan Roy for Dr. Tester, and Blacky for ArtView.</p><p>• Jon Olav Hauglid and Argent77 for <a href="https://github.com/Argent77/NearInfinity">Near Infinity</a>.</p><p>• Andrew Bridges for BAM Workshop 2, Avenger for DLTCEP, and Igi for the <a href="https://gibberlings3.github.io/iesdp/">IESDP</a>.</p><p>• Wes Weimer, The_Bigg and Wisp for <a href="https://github.com/WeiDUorg/weidu">WeiDU</a>.</p><p>• The <a href="https://www.baldursgateworld.fr/">Couronne de Cuivre</a> community and Infinity Engine modders.</p><p>• To the creators of ChatGPT, a wonderful tool that makes it possible to do so many things.</p><p class="small">Arcanum and its assets belong to their respective rights holders. Diablo II and its assets belong to their respective rights holders. This is a fan project with no affiliation with the creators of these games.</p><div class="backtop"><a href="#top">Back to top</a></div></section>
+</div>
+</div>
+</body>
+</html>

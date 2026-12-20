@@ -1,0 +1,543 @@
+/////////////////////////////////////////////////////
+///////////////  Animaux de la ferme ///////////////
+/////////////////////////////////////////////////////
+
+//Boar
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Boar~ UNLESS ~Arcanum_Boar$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Boar.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Boar~  ~override~
+
+//Bunny (of Caerbannog)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Bunny~ UNLESS ~Arcanum_Bunny$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/bunny.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Bunny~  ~override~
+
+//Chicken
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_chicken~ UNLESS ~Arcanum_chicken$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Chicken.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Chicken~  ~override~
+
+//Cow
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Cow~ UNLESS ~Arcanum_Cow$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/cow.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Cow~  ~override~
+
+//Pig
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Pig~ UNLESS ~Arcanum_Pig$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Pig.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Pig~  ~override~
+
+//Sheep
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Sheep~ UNLESS ~Arcanum_Sheep$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Sheep.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Sheep~  ~override~
+
+
+/////////////////////////////////////////////////////
+//////////////////  Bêtes sauvages //////////////////
+/////////////////////////////////////////////////////
+
+//Bear
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_bear~ UNLESS ~Arcanum_bear$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/bear.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Bear~  ~override~
+
+//Feline - brown
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_feline_brown~ UNLESS ~Arcanum_feline_brown$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Feline - Brown.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Feline - Brown~  ~override~
+
+//Feline - grey
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Feline_grey~ UNLESS ~Arcanum_Feline_grey$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Feline - grey.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Feline - grey~  ~override~
+
+//Gecko
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_gecko~ UNLESS ~Arcanum_gecko$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/gecko.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Gecko~  ~override~
+
+//Gorilla
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Gorilla~ UNLESS ~Arcanum_Gorilla$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/gorilla.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Gorilla~  ~override~
+
+//Gorilla - Mutant
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Gorilla_Mutant~ UNLESS ~Arcanum_Gorilla_Mutant$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Gorilla - Mutant.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Gorilla - Mutant~  ~override~
+
+//Rat
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Rat~ UNLESS ~Arcanum_Rat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Rat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Rat~  ~override~
+
+//Wolf
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_wolf~ UNLESS ~Arcanum_wolf$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Wolf.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Wolf~  ~override~
+
+
+/////////////////////////////////////////////////////
+//////////////////  Morts vivants ///////////////////
+/////////////////////////////////////////////////////
+
+//Garbage Monster - undead
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Vegetal_Critter_Undead~ UNLESS ~Arcanum_Vegetal_Critter_Undead$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Undead/Garbage Monster - undead.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Undead/Garbage Monster - undead~  ~override~
+
+//Lich
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_lich~ UNLESS ~Arcanum_lich$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Undead/lich.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Undead/Lich~  ~override~
+
+//Mummy
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Mummy~ UNLESS ~Arcanum_Mummy$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Undead/mummy.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Undead/mummy~  ~override~
+
+//Skeleton
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Skeleton~ UNLESS ~Arcanum_Skeleton$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Undead/Skeleton.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Undead/Skeleton~  ~override~
+
+//Zombie
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Zombi~ UNLESS ~Arcanum_Zombi$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Undead/zombi.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Undead/Zombi~  ~override~
+
+
+/////////////////////////////////////////////////////
+///////////////////// Elementaux ////////////////////
+/////////////////////////////////////////////////////
+
+//Air elemental
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Air_elemental~ UNLESS ~Arcanum_Air_elemental$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Elementals/Air elemental.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Elementals/Air elemental~  ~override~
+
+//Fire Elemental
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_fire_elemental~ UNLESS ~Arcanum_fire_elemental$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Elementals/Fire elemental.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Elementals/Fire elemental~  ~override~
+
+//Water elemental
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Water_elemental~ UNLESS ~Arcanum_Water_elemental$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Elementals/Water elemental.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Elementals/Water elemental~  ~override~
+
+//Stone Golem
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Stone_Folem~ UNLESS ~Arcanum_Stone_Folem$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Elementals/Stone golem.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Elementals/Stone golem~  ~override~
+
+//Garbage Giant
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Garbage_Giant~ UNLESS ~Arcanum_Garbage_Giant$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Elementals/Garbage Giant.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Elementals/Garbage Giant~  ~override~
+
+//Garbage Monster
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Garbage_Monster~ UNLESS ~Arcanum_Garbage_Monster$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Elementals/Garbage Monster.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Elementals/Garbage Monster~  ~override~
+
+
+/////////////////////////////////////////////////////
+///////////////////// Humanoïdes ////////////////////
+/////////////////////////////////////////////////////
+
+//Black knight
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Black_knight~ UNLESS ~Arcanum_Black_knight$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Black knight.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Black knight~  ~override~
+
+//Dread Knight
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Dread_Knight~ UNLESS ~Arcanum_Dread_Knight$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Dread Knight.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Dread Knight~  ~override~
+
+//Kite
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_kite~ UNLESS ~Arcanum_kite$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Kite.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Kite~  ~override~
+//Lizardman
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Lizardman~ UNLESS ~Arcanum_Lizardman$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Lizardman.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Lizardman~  ~override~
+
+//Nature Spirit
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Nature_Spirit~ UNLESS ~Arcanum_Nature_Spirit$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Nature Spirit.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Nature Spirit~  ~override~
+
+//Void Demon
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Void_Demon~ UNLESS ~Arcanum_Void_Demon$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Void Demon.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Void Demon~  ~override~
+
+//Void Demon - Greater
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Void_Demon_Greater~ UNLESS ~Arcanum_Void_Demon_Greater$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Void Demon - Greater.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Void Demon - Greater~  ~override~
+
+
+//Werewolf
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_werewolf~ UNLESS ~Arcanum_werewolf$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/werewolf.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/werewolf~  ~override~
+
+
+////////////////////////////////////////////////////
+////////////////////// Monstres ////////////////////
+////////////////////////////////////////////////////
+
+//Kerghan's Avatar
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Kerghan's_Avatar~ UNLESS ~Arcanum_Kerghan's_Avatar$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Kerghan's Avatar.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Kerghan's Avatar~  ~override~
+
+//Serpent man
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Serpent_man~ UNLESS ~Arcanum_Serpent_man$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Serpent man.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Serpent man~  ~override~
+
+//Spider
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_spider~ UNLESS ~Arcanum_spider$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/spider.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Spider~  ~override~
+
+//Spider Queen
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_spider_queen~ UNLESS ~Arcanum_spider_queen$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Spider queen.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Spider queen~  ~override~
+
+//Void Jellyfish
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Void_Jellyfish~ UNLESS ~Arcanum_Void_Jellyfish$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Void Jellyfish.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Void Jellyfish~  ~override~
+
+//Void Lizard
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Void_Lizard~ UNLESS ~Arcanum_Void_Lizard$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Void Lizard.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Void Lizard~  ~override~
+
+//Void Lizard - Greater
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Void_Lizard_Greater~ UNLESS ~Arcanum_Void_Lizard_Greater$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Void Lizard - Greater.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Void Lizard - Greater~  ~override~
+
+//Will'o Wisp
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_will'o_wisp~ UNLESS ~Arcanum_will'o_wisp$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Will'o Wisp.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Will'o Wisp~  ~override~
+
+
+////////////////////////////////////////////////////
+/////////////////// Constructions //////////////////
+////////////////////////////////////////////////////
+
+
+//Automate
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0x7000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Automate~ UNLESS ~Arcanum_Automate$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Automate.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Automate~  ~override~
+
+//Mechanical spider
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Mechanical_Spider_Green~ UNLESS ~Mechanical_Spider_Green$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Mechanical spider.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Mechanical spider~  ~override~

@@ -1,0 +1,1832 @@
+/////////////////////////////////////////////////////
+////////////////  TRUCS DE CLASSES  /////////////////
+/////////////////////////////////////////////////////
+
+//Blood golem
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Blood_Golem~ UNLESS ~DII_Blood_Golem$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Blood golem.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Blood Golem~  ~override~
+
+//Iron golem
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Iron_Golem~ UNLESS ~DII_Iron_Golem$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Iron golem.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Iron golem~  ~override~
+
+//Fire golem
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Fire_Golem~ UNLESS ~DII_Fire_Golem$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Fire golem.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Fire golem~  ~override~
+
+//Clay golem
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Clay_Golem~ UNLESS ~DII_Clay_Golem$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Clay golem.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Clay golem~  ~override~
+
+//Bear
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Bear~ UNLESS ~DII_Bear$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Bear.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Bear~  ~override~
+
+//Wolf
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Wolf~ UNLESS ~DII_Wolf$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Wolf.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Wolf~  ~override~
+
+//Werewolf
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Werewolf~ UNLESS ~DII_Werewolf$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Werewolf.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Werewolf~  ~override~
+
+//Werebear
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Ulb_D2_Werebear~ UNLESS ~Ulb_D2_Werebear$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Werebear.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Class mobs/Werebear~  ~override~
+
+
+
+
+               
+//Hell cow
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% bovine_axe_thing~ UNLESS ~bovine_axe_thing$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Misc/bovine_axe_thing.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Misc/bovine_axe_thing~  ~override~
+
+//Camel
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Camel~ UNLESS ~DII_Camel$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Camel.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Camel~  ~override~
+
+//Cow
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Cow~ UNLESS ~DII_Cow$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Cow.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Cow~  ~override~
+
+//Evil Hole
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Evil_Hole~ UNLESS ~DII_Evil_Hole$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Evil Hole.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Evil Hole~  ~override~
+
+//Evil Hut
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Evil_Hut~ UNLESS ~DII_Evil_Hut$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Evil Hut.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Evil Hut~  ~override~
+
+//Foul Crow Nest
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Foul_Crow_Nest~ UNLESS ~DII_Foul_Crow_Nest$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Foul Crow Nest.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Foul Crow Nest~  ~override~
+
+//Minion Spawner
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Minion_Spawner~ UNLESS ~DII_Minion_Spawner$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Minion Spawner.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Minion Spawner~  ~override~
+
+//Mummy Generator
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Mummy_Generator~ UNLESS ~DII_Mummy_Generator$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Mummy Generator.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Mummy Generator~  ~override~
+
+//Sand Maggot egg
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Sand_Maggot_egg~ UNLESS ~DII_Sand_Maggot_egg$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Sand Maggot Egg.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Sand Maggot Egg~  ~override~
+
+//Sucker Nest
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Sucker_Nest~ UNLESS ~DII_Sucker_Nest$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Sucker Nest.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Sucker Nest~  ~override~
+
+//Tentacled Horror
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Tentacled_Horror~ UNLESS ~DII_Tentacled_Horror$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Tentacled Horror.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Tentacled Horror~  ~override~
+
+//Lightning Spire
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Lightning_Spire~ UNLESS ~DII_Lightning_Spire$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Lightning Spire.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Lightning Spire~  ~override~
+
+//Baal Tentacle
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Baal_Tentacle~ UNLESS ~DII_Baal_Tentacle$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Baal Tentacle.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Baal Tentacle~  ~override~
+
+//Water Tentacle
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Water_Tentacle~ UNLESS ~DII_Water_Tentacle$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Water Tentacle.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Water Tentacle~  ~override~
+
+//Wake of Destruction
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Wake_of_Destruction~ UNLESS ~DII_Wake_of_Destruction$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Wake of Destruction.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Wake of Destruction~  ~override~
+
+//Barricade Door - Right
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Barricade_Door_Right~ UNLESS ~DII_Barricade_Door_Right$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Barricade Door - Right.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Barricade Door - Right~  ~override~
+
+//Barricade Door - Left
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Barricade_Door_Left~ UNLESS ~DII_Barricade_Door_Left$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Barricade Door - Left.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Barricade Door - Left~  ~override~
+
+//Barricade Wall - Left
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Barricade_Wall_Left~ UNLESS ~DII_Barricade_Wall_Left$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Barricade Wall - Left.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Barricade Wall - Left~  ~override~
+
+//Barricade Wall - Right
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Barricade_Wall_Right~ UNLESS ~DII_Barricade_Wall_Right$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Barricade Wall - Right.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Placeables/Barricade Wall - Right~  ~override~
+
+
+/////////////////////////////////////////////////////
+/////////////////////  Acte 1  //////////////////////
+/////////////////////////////////////////////////////
+
+
+//Andariel
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Andariel~ UNLESS ~DII_Andariel$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Andariel.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Andariel~  ~override~
+
+//Corrupt Rogue Archer
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Corrupt_Rogue_Archer~ UNLESS ~DII_Corrupt_Rogue_Archer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Corrupt Rogue Archer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Corrupt Rogue Archer~  ~override~
+
+//Corrupt Rogue Armored
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Corrupt_Rogue_Armored~ UNLESS ~DII_Corrupt_Rogue_Armored$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Corrupt Rogue Armored.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Corrupt Rogue Armored~  ~override~
+
+//Corrupt Rogue Lancer
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Corrupt_Rogue_Lancer~ UNLESS ~DII_Corrupt_Rogue_Lancer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Corrupt Rogue Lancer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Corrupt Rogue Lancer~  ~override~
+
+//Fallen
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Fallen~ UNLESS ~DII_Fallen$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Fallen.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Fallen~  ~override~
+
+//Fallen Torchbearer
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Fallen_Torchbearer~ UNLESS ~DII_Fallen_Torchbearer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Fallen Torchbearer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Fallen Torchbearer~  ~override~
+
+//Fallen Shaman
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Fallen_Shaman~ UNLESS ~DII_Fallen_Shaman$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Fallen Shaman.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Fallen Shaman~  ~override~
+
+//Foul Crow
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Foul_Crow~ UNLESS ~DII_Foul_Crow$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Foul Crow.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Foul Crow~  ~override~
+
+//Giant spider
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Giant_spider~ UNLESS ~DII_Giant_spider$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Giant spider.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Giant spider~  ~override~
+
+//Goatman
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Goatman~ UNLESS ~DII_Goatman$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Goatman.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Goatman~  ~override~
+
+//Griswold
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Griswold~ UNLESS ~DII_Griswold$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Griswold.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Griswold~  ~override~
+
+//Rogue Archer
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Rogue_Archer~ UNLESS ~DII_Rogue_Archer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Rogue Archer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Rogue Archer~  ~override~
+
+//Skeleton Archer
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Skeleton_Archer~ UNLESS ~DII_Skeleton_Archer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Skeleton Archer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Skeleton Archer~  ~override~
+
+//Skeleton Axe
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Skeleton_Axe~ UNLESS ~DII_Skeleton_Axe$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Skeleton Axe.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Skeleton Axe~  ~override~
+
+//Skeleton Mage Fire
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Skeleton_Mage_Fire~ UNLESS ~DII_Skeleton_Mage_Fire$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Skeleton Mage Fire.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Skeleton Mage Fire~  ~override~
+
+//Skeleton Mage Poison
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Skeleton_Mage_Poison~ UNLESS ~DII_Skeleton_Mage_Poison$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Skeleton Mage Poison.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Skeleton Mage Poison~  ~override~
+
+//Skeleton Sword Shield
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Skeleton_Sword_Shield~ UNLESS ~DII_Skeleton_Sword_Shield$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Skeleton Sword Shield.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Skeleton Sword Shield~  ~override~
+
+//Tainted
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Tainted~ UNLESS ~DII_Tainted$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Tainted.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Tainted~  ~override~
+
+//Stinger
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Stinger~ UNLESS ~DII_Stinger$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Stinger.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Stinger~  ~override~
+
+//The Blacksmith
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_The_Blacksmith~ UNLESS ~DII_The_Blacksmith$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/The Blacksmith.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/The Blacksmith~  ~override~
+
+//Wraith
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Wraith~ UNLESS ~DII_Wraith$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Wraith.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Wraith~  ~override~
+
+//Yeti
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Yeti~ UNLESS ~DII_Yeti$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Yeti.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Yeti~  ~override~
+
+//Zombie
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Zombie~ UNLESS ~DII_Zombie$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Zombie.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 1/Zombie~  ~override~
+
+/////////////////////////////////////////////////////
+////////////////////  Acte 2  ////////////////////
+/////////////////////////////////////////////////////
+
+//Bat
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Bat~ UNLESS ~DII_Bat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Bat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Bat~  ~override~
+
+//Blunderbore
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Blunderbore~ UNLESS ~DII_Blunderbore$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Blunderbore.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Blunderbore~  ~override~
+
+//Claw Viper
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Claw_Viper~ UNLESS ~DII_Claw_Viper$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Claw Viper.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Claw Viper~  ~override~
+
+//Desert Mercenary
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Desert_Mercenary~ UNLESS ~DII_Desert_Mercenary$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Desert Mercenary.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Desert Mercenary~  ~override~
+
+//Dune Beast
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Dune_Beast~ UNLESS ~DII_Dune_Beast$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Dune Beast.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Dune Beast~  ~override~
+
+//Duriel
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Duriel~ UNLESS ~DII_Duriel$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Duriel.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Duriel~  ~override~
+
+//Maggot Queen
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Maggot_Queen~ UNLESS ~DII_Maggot_Queen$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Maggot queen.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Maggot Queen~  ~override~
+
+//Mummy
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Mummy~ UNLESS ~DII_Mummy$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Mummy.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Mummy~  ~override~
+
+//Panther Woman
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Panther_Woman~ UNLESS ~DII_Panther_Woman$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Panther Woman.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Panther Woman~  ~override~
+
+//Radament
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Radament~ UNLESS ~DII_Radament$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Radament.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Radament~  ~override~
+
+//Sand Leaper
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Sand_Leaper~ UNLESS ~DII_Sand_Leaper$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Sand Leaper.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Sand Leaper~  ~override~
+
+//Sand Maggot
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Sand_Maggot~ UNLESS ~DII_Sand_Maggot$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Sand maggot.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Sand Maggot~  ~override~
+
+//Sand Maggot young
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Sand_Maggot_young~ UNLESS ~DII_Sand_Maggot_young$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Sand maggot young.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Sand Maggot young~  ~override~
+
+//Sand Raider
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Sand_Raider~ UNLESS ~DII_Sand_Raider$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Sand Raider.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Sand Raider~  ~override~
+
+//Scarab Demon
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Scarab_Demon~ UNLESS ~DII_Scarab_Demon$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Scarab Demon.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Scarab Demon~  ~override~
+
+//Summoner
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Summoner~ UNLESS ~DII_Summoner$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Summoner.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Summoner~  ~override~
+
+//Flying Sword
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Flying_Sword~ UNLESS ~DII_Flying_Sword$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Flying Sword.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Flying Sword~  ~override~
+
+//Unraveler
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Unraveler~ UNLESS ~DII_Unraveler$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Unraveler.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Unraveler~  ~override~
+
+//Vampire
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Vampire~ UNLESS ~DII_Vampire$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Vampire.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Vampire~  ~override~
+
+//Vulture Demon
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Vulture_Demon~ UNLESS ~DII_Vulture_Demon$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Vulture Demon.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 2/Vulture Demon~  ~override~
+
+/////////////////////////////////////////////////////
+////////////////////  Acte 3  ////////////////////
+/////////////////////////////////////////////////////
+
+//Council Member
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Council_Member~ UNLESS ~DII_Council_Member$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Council Member.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Council Member~  ~override~
+
+//Cantor
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Cantor~ UNLESS ~DII_Cantor$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Cantor.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Cantor~  ~override~
+
+//Fetish
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Fetish~ UNLESS ~DII_Fetish$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Fetish.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Fetish~  ~override~
+
+//Fetish Blowgunner
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Fetish_Blowgunner~ UNLESS ~DII_Fetish_Blowgunner$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Fetish Blowgunner.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Fetish Blowgunner~  ~override~
+
+//Fetish Shaman
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Fetish_Shaman~ UNLESS ~DII_Fetish_Shaman$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Fetish Shaman.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Fetish Shaman~  ~override~
+
+//Iron Wolf Sword
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Iron_Wolf_Sword~ UNLESS ~DII_Iron_Wolf_Sword$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Iron Wolf Sword.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Iron Wolf Sword~  ~override~
+
+//Iron Wolf Wand
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Iron_Wolf_Wand~ UNLESS ~DII_Iron_Wolf_Wand$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Iron Wolf Wand.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Iron Wolf Wand~  ~override~
+
+//Fetish Spearman
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Fetish_Spearman~ UNLESS ~DII_Fetish_Spearman$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Fetish Spearman.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Fetish Spearman~  ~override~
+
+//Mephisto
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Mephisto~ UNLESS ~DII_Mephisto$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Mephisto.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Mephisto~  ~override~
+
+//Mosquito
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Mosquito~ UNLESS ~DII_Mosquito$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Mosquito.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Mosquito~  ~override~
+
+//Mosquito - dark
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Mosquito_dark~ UNLESS ~DII_Mosquito_dark$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Mosquito - dark.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Mosquito - dark~  ~override~
+
+//Swamp Dweller
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Swamp_Dweller~ UNLESS ~DII_Swamp_Dweller$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Swamp Dweller.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Swamp Dweller~  ~override~
+
+//Swarm
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Swarm~ UNLESS ~DII_Swarm$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Swarm.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Swarm~  ~override~
+
+//Tentacle Beast
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Tentacle_Beast~ UNLESS ~DII_Tentacle_Beast$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Tentacle Beast.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Tentacle Beast~  ~override~
+
+//Thorned Hulk
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Thorned_Hulk~ UNLESS ~DII_Thorned_Hulk$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Thorned Hulk.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Thorned Hulk~  ~override~
+
+//Undead Fetish
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Undead_Fetish~ UNLESS ~DII_Undead_Fetish$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Undead Fetish.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Undead Fetish~  ~override~
+
+//Undead Fetish Spearman
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Undead_Fetish_Spearman~ UNLESS ~DII_Undead_Fetish_Spearman$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Undead Fetish Spearman.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Undead Fetish Spearman~  ~override~
+
+//Willowisp
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Willowisp~ UNLESS ~DII_Willowisp$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Willowisp.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Willowisp~  ~override~
+
+//Zealot with Halberd
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Zealot_with_Halberd~ UNLESS ~DII_Zealot_with_Halberd$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Zealot with Halberd.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Zealot with Halberd~  ~override~
+
+//Zealot
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Zealot~ UNLESS ~DII_Zealot$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Zealot.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 3/Zealot~  ~override~
+
+
+/////////////////////////////////////////////////////
+////////////////////  Acte 4  ////////////////////
+/////////////////////////////////////////////////////
+
+
+//Corpse Spitter
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Corpse_Spitter~ UNLESS ~DII_Corpse_Spitter$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Corpse Spitter.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Corpse Spitter~  ~override~
+
+//Demon
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Demon~ UNLESS ~DII_Demon$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Demon.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Demon~  ~override~
+
+//Diablo
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Diablo~ UNLESS ~DII_Diablo$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Diablo.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Diablo~  ~override~
+
+//Izual
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Izual~ UNLESS ~DII_Izual$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Izual.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Izual~  ~override~
+
+//Oblivion Knight Dual Fire
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Oblivion_Knight_Dual_Fire~ UNLESS ~DII_Oblivion_Knight_Dual_Fire$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Oblivion Knight Dual Fire.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Oblivion Knight Dual Fire~  ~override~
+
+//Oblivion Knight Dual Poison
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Oblivion_Knight_Dual_Poison~ UNLESS ~DII_Oblivion_Knight_Dual_Poison$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Oblivion Knight Dual Poison.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Oblivion Knight Dual Poison~  ~override~
+
+//Oblivion Knight Electricity
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Oblivion_Knight_Electricity~ UNLESS ~DII_Oblivion_Knight_Electricity$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Oblivion Knight Electricity.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Oblivion Knight Electricity~  ~override~
+
+//Storm Caster
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Storm_Caster~ UNLESS ~DII_Storm_Caster$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Storm Caster.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Storm Caster~  ~override~
+
+//Vile Child
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Vile_Child~ UNLESS ~DII_Vile_Child$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Vile Child.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Vile Child~  ~override~
+
+//Vile Mother
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Vile_Mother~ UNLESS ~DII_Vile_Mother$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Vile Mother.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 4/Vile Mother~  ~override~
+
+/////////////////////////////////////////////////////
+////////////////////  Acte 5  ////////////////////
+/////////////////////////////////////////////////////
+
+//Baal
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Baal~ UNLESS ~DII_Baal$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Baal.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Baal~  ~override~
+
+//Baal's Minion
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Baals_Minion~ UNLESS ~DII_Baals_Minion$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Baal's Minion.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Baal's Minion~  ~override~
+
+//Barbarian
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Barbarian~ UNLESS ~DII_Barbarian$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Barbarian.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Barbarian~  ~override~
+
+//Barbarian - Armored
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Barbarian_Armored~ UNLESS ~DII_Barbarian_Armored$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Barbarian - Armored.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Barbarian - Armored~  ~override~
+
+//Barbarian - Two Axes
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Barbarian_Two_Axes~ UNLESS ~DII_Barbarian_Two_Axes$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Barbarian - Two Axes.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Barbarian - Two Axes~  ~override~
+
+//Barbarian - Two Swords
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Barbarian_Two_Swords~ UNLESS ~DII_Barbarian_Two_Swords$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Barbarian - Two Swords.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Barbarian - Two Swords~  ~override~
+
+//Talic
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Talic~ UNLESS ~DII_Talic$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Talic.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Talic~  ~override~
+
+//Korlic
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Korlic~ UNLESS ~DII_Korlic$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Korlic.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Korlic~  ~override~
+
+//Madawc
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Madawc~ UNLESS ~DII_Madawc$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Madawc.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Madawc~  ~override~
+
+//Blood Lord
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Blood_Lord~ UNLESS ~DII_Blood_Lord$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Blood Lord.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Blood Lord~  ~override~
+
+//Death Mauler
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Death_Mauler~ UNLESS ~DII_Death_Mauler$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Death Mauler.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Death Mauler~  ~override~
+
+//Enslaved
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Enslaved~ UNLESS ~DII_Enslaved$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Enslaved.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Enslaved~  ~override~
+
+//Frozen Horror
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Frozen_Horror~ UNLESS ~DII_Frozen_Horror$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Frozen Horror.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Frozen Horror~  ~override~
+
+//Imp
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Imp~ UNLESS ~DII_Imp$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Imp.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Imp~  ~override~
+
+//Overseer
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Overseer~ UNLESS ~DII_Overseer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Overseer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Overseer~  ~override~
+
+//Overseer Elite
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Overseer_Elite~ UNLESS ~DII_Overseer_Elite$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Overseer Elite.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Overseer Elite~  ~override~
+
+//Nihlathak
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Nihlathak~ UNLESS ~DII_Nihlathak$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Nihlathak.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Nihlathak~  ~override~
+
+//Pain Worm
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Pain_Worm~ UNLESS ~DII_Pain_Worm$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Pain Worm.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Pain Worm~  ~override~
+
+//Putrid Defiler
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Putrid_Defiler~ UNLESS ~DII_Putrid_Defiler$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Putrid Defiler.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Putrid Defiler~  ~override~
+
+//Reanimated Horde
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Reanimated_Horde~ UNLESS ~DII_Reanimated_Horde$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Reanimated Horde.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Reanimated Horde~  ~override~
+
+//Siege Beast
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Siege_Beast~ UNLESS ~DII_Siege_Beast$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Siege Beast.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Siege Beast~  ~override~
+
+//Snow Yeti
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Snow_Yeti~ UNLESS ~DII_Snow_Yeti$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Snow Yeti.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Snow Yeti~  ~override~
+
+//Succubus
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Succubus~ UNLESS ~DII_Succubus$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Succubus.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Succubus~  ~override~
+
+//Succubus - Greater 
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Succubus_Greater~ UNLESS ~DII_Succubus_Greater$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Succubus - Greater.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Succubus - Greater~  ~override~
+
+
+//Suicide Minion
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Suicide_Minion~ UNLESS ~DII_Suicide_Minion$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Suicide Minion.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Acte 5/Suicide Minion~  ~override~
+
+
+
+/////////////////////////////////////////////////////
+////////////////////  Classes  /////////////////////
+/////////////////////////////////////////////////////
+
+//Amazon - Bow
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Amazon_Bow~ UNLESS ~DII_Amazon_Bow$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Amazon - Bow.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Amazon - Bow~  ~override~
+
+//Amazon - Spear
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Amazon_Spear~ UNLESS ~DII_Amazon_Spear$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Amazon - Spear.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Amazon - Spear~  ~override~
+
+//Assassin - Claw and Shield
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Assassin_Claw_and_Shield~ UNLESS ~DII_Assassin_Claw_and_Shield$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Assassin - Claw and Shield.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Assassin - Claw and Shield~  ~override~
+
+//Assassin - Dual Claws
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Assassin_Dual_Claws~ UNLESS ~DII_Assassin_Dual_Claws$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Assassin - Dual Claws.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Assassin - Dual Claws~  ~override~
+
+//Assassin - Dual Katars
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Assassin_Dual_Katars~ UNLESS ~DII_Assassin_Dual_Katars$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Assassin - Dual Katars.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Assassin - Dual Katars~  ~override~
+
+//Barbarian - Dual Axes
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Barbarian_Dual_Axes~ UNLESS ~DII_Barbarian_Dual_Axes$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Barbarian - Dual Axes.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Barbarian - Dual Axes~  ~override~
+
+//Barbarian - Great Sword
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Barbarian_Great_Sword~ UNLESS ~DII_Barbarian_Great_Sword$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Barbarian - Great Sword.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Barbarian - Great Sword~  ~override~
+
+//Barbarian - Long Sword
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Barbarian_Long_Sword~ UNLESS ~DII_Barbarian_Long_Sword$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Barbarian - Long Sword.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Barbarian - Long Sword~  ~override~
+
+//Druid - Club
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Druid_Club~ UNLESS ~DII_Druid_Club$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Druid - Club.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Druid - Club~  ~override~
+
+//Druid - Scythe
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Druid_Scythe~ UNLESS ~DII_Druid_Scythe$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Druid - Scythe.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Druid - Scythe~  ~override~
+
+//Druid - Staff
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Druid_Staff~ UNLESS ~DII_Druid_Staff$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Druid - Staff.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Druid - Staff~  ~override~
+
+//Necromancer - Bone Wand
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Necromancer_Bone_Wand~ UNLESS ~DII_Necromancer_Bone_Wand$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Necromancer - Bone Wand.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Necromancer - Bone Wand~  ~override~
+
+//Necromancer - Crossbow
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Necromancer_Crossbow~ UNLESS ~DII_Necromancer_Crossbow$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Necromancer - Crossbow.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Necromancer - Crossbow~  ~override~
+
+//Necromancer - Flail
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Necromancer_Flail~ UNLESS ~DII_Necromancer_Flail$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Necromancer - Flail.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Necromancer - Flail~  ~override~
+
+//Paladin - Great Sword
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Paladin_Great_Sword~ UNLESS ~DII_Paladin_Great_Sword$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Paladin - Great Sword.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Paladin - Great Sword~  ~override~
+
+//Paladin - Long Sword
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Paladin_Long_Sword~ UNLESS ~DII_Paladin_Long_Sword$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Paladin - Long Sword.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Paladin - Long Sword~  ~override~
+
+//Paladin - Mace
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Paladin_Mace~ UNLESS ~DII_Paladin_Mace$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Paladin - Mace.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Paladin - Mace~  ~override~
+
+//Sorceress - Bow
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Sorceress_Bow~ UNLESS ~DII_Sorceress_Bow$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Sorceress - Bow.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Sorceress - Bow~  ~override~
+
+//Sorceress - Orb
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Sorceress_Orb~ UNLESS ~DII_Sorceress_Orb$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Sorceress - Orb.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Sorceress - Orb~  ~override~
+
+//Sorceress - Staff
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Sorceress_Staff~ UNLESS ~DII_Sorceress_Staff$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Sorceress - Staff.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Classes/Sorceress - Staff~  ~override~
+
+
+/////////////////////////////////////////////////////
+//////////////////  Non-utilisés  ///////////////////
+/////////////////////////////////////////////////////
+
+//Bug
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Bug~ UNLESS ~DII_Bug$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Unused/Bug.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Unused/Bug~  ~override~
+
+//Butcher
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Butcher~ UNLESS ~DII_Butcher$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Unused/Butcher.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Unused/Butcher~  ~override~
+
+
+//Quill Bear
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Quill_Bear~ UNLESS ~DII_Quill_Bear$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Unused/Quill Bear.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Unused/Quill Bear~  ~override~
+
+//Bone Wall
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL ~No free creature animation slot found.~
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DII_Bone_Wall~ UNLESS ~DII_Bone_Wall$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Bone wall.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/DiabloII/Misc/Bone Wall~  ~override~
