@@ -7,11 +7,11 @@
 
 **Author** : **Deratiseur**
 
-[Lien vers le forum français](https://www.baldursgateworld.fr/viewtopic.php?p=533894)  
-[Link to the beamdog forum](https://forums.beamdog.com/discussion/90931/192-new-monster-animations)  
-  
+[Forum français – La Couronne de Cuivre (CDC)](https://www.baldursgateworld.fr/viewtopic.php?p=533894)  
+[English forum – Beamdog](https://forums.beamdog.com/discussion/90931/192-new-monster-animations)
+
 [Lisez_moi complet](https://htmlpreview.github.io/?https://github.com/Deratiseur/Animation/blob/main/Derats_Animations_Pack/Documents/Readme_French.html)  
-[Full Readme](https://htmlpreview.github.io/?https://github.com/Deratiseur/Animation/blob/main/Derats_Animations_Pack/Documents/Readme_English.html)  
+[Full Readme](https://htmlpreview.github.io/?https://github.com/Deratiseur/Animation/blob/main/Derats_Animations_Pack/Documents/Readme_English.html)
 
 <table>
 <tr>
