@@ -1,0 +1,66 @@
+﻿CLASSES - nettoyage des residus
+Analyse de tous les BAM des 20 dossiers.
+Seuls les BAM modifies sont inclus, dans les dossiers d origine.
+Aucune modification de palette, centre, dimension, cycle ou nombre de frames.
+Aucun test en jeu.
+Les superpositions et contours noirs ne sont pas traites ici.
+Les effets, armes, os, lambeaux et ombres ambigus sont conserves par prudence.
+La detection des ilots ne detecte pas les residus connectes au corps.
+
+Amazon - Bow : 26 BAM examines, 4 BAM modifies, 68 frames stockees corrigees.
+  D2A2GU.BAM: 21 frames modifiees (cycles/frames: 1/1, 1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8, 3/1, 3/2, 3/3, 3/7, 4/1, 4/2, 4/3, 4/4, 4/5, 4/6, 5/1, 5/4, 5/5)
+  D2A2GUE.BAM: 13 frames modifiees (cycles/frames: 6/1, 6/4, 6/5, 6/6, 7/1, 7/2, 7/3, 7/4, 7/5, 8/1, 8/2, 8/3, 8/4)
+  D2A2SL.BAM: 21 frames modifiees (cycles/frames: 1/23, 1/22, 1/21, 1/20, 1/19, 1/18, 1/17, 1/16, 3/23, 3/22, 3/21, 3/17, 4/23, 4/22, 4/21, 4/20, 4/19, 4/18, 5/23, 5/20, 5/19)
+  D2A2SLE.BAM: 13 frames modifiees (cycles/frames: 6/23, 6/20, 6/19, 6/18, 7/23, 7/22, 7/21, 7/20, 7/19, 8/23, 8/22, 8/21, 8/20)
+Amazon - Spear : 24 BAM examines, 4 BAM modifies, 68 frames stockees corrigees.
+  D2A1GU.BAM: 21 frames modifiees (cycles/frames: 1/1, 1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8, 3/1, 3/2, 3/3, 3/7, 4/1, 4/2, 4/3, 4/4, 4/5, 4/6, 5/1, 5/4, 5/5)
+  D2A1GUE.BAM: 13 frames modifiees (cycles/frames: 6/1, 6/4, 6/5, 6/6, 7/1, 7/2, 7/3, 7/4, 7/5, 8/1, 8/2, 8/3, 8/4)
+  D2A1SL.BAM: 21 frames modifiees (cycles/frames: 1/23, 1/22, 1/21, 1/20, 1/19, 1/18, 1/17, 1/16, 3/23, 3/22, 3/21, 3/17, 4/23, 4/22, 4/21, 4/20, 4/19, 4/18, 5/23, 5/20, 5/19)
+  D2A1SLE.BAM: 13 frames modifiees (cycles/frames: 6/23, 6/20, 6/19, 6/18, 7/23, 7/22, 7/21, 7/20, 7/19, 8/23, 8/22, 8/21, 8/20)
+Assassin - Claw and Shield : 24 BAM examines, 4 BAM modifies, 56 frames stockees corrigees.
+  D2T3GU.BAM: 22 frames modifiees (cycles/frames: 1/1, 1/2, 1/3, 1/4, 1/5, 1/6, 2/1, 2/2, 2/3, 2/4, 2/5, 2/6, 3/2, 3/3, 3/5, 3/7, 4/4, 5/1, 5/2, 5/3, 5/4, 5/5)
+  D2T3GUE.BAM: 6 frames modifiees (cycles/frames: 6/1, 6/2, 6/3, 6/4, 7/1, 7/2)
+  D2T3SL.BAM: 22 frames modifiees (cycles/frames: 1/20, 1/19, 1/18, 1/17, 1/16, 1/15, 2/20, 2/19, 2/18, 2/17, 2/16, 2/15, 3/19, 3/18, 3/16, 3/14, 4/17, 5/20, 5/19, 5/18, 5/17, 5/16)
+  D2T3SLE.BAM: 6 frames modifiees (cycles/frames: 6/20, 6/19, 6/18, 6/17, 7/20, 7/19)
+Assassin - Dual Claws : 24 BAM examines, 4 BAM modifies, 56 frames stockees corrigees.
+  D2T1GU.BAM: 22 frames modifiees (cycles/frames: 1/1, 1/2, 1/3, 1/4, 1/5, 1/6, 2/1, 2/2, 2/3, 2/4, 2/5, 2/6, 3/2, 3/3, 3/5, 3/7, 4/4, 5/1, 5/2, 5/3, 5/4, 5/5)
+  D2T1GUE.BAM: 6 frames modifiees (cycles/frames: 6/1, 6/2, 6/3, 6/4, 7/1, 7/2)
+  D2T1SL.BAM: 22 frames modifiees (cycles/frames: 1/20, 1/19, 1/18, 1/17, 1/16, 1/15, 2/20, 2/19, 2/18, 2/17, 2/16, 2/15, 3/19, 3/18, 3/16, 3/14, 4/17, 5/20, 5/19, 5/18, 5/17, 5/16)
+  D2T1SLE.BAM: 6 frames modifiees (cycles/frames: 6/20, 6/19, 6/18, 6/17, 7/20, 7/19)
+Assassin - Dual Katars : 24 BAM examines, 4 BAM modifies, 56 frames stockees corrigees.
+  D2T2GU.BAM: 22 frames modifiees (cycles/frames: 1/1, 1/2, 1/3, 1/4, 1/5, 1/6, 2/1, 2/2, 2/3, 2/4, 2/5, 2/6, 3/2, 3/3, 3/5, 3/7, 4/4, 5/1, 5/2, 5/3, 5/4, 5/5)
+  D2T2GUE.BAM: 6 frames modifiees (cycles/frames: 6/1, 6/2, 6/3, 6/4, 7/1, 7/2)
+  D2T2SL.BAM: 22 frames modifiees (cycles/frames: 1/20, 1/19, 1/18, 1/17, 1/16, 1/15, 2/20, 2/19, 2/18, 2/17, 2/16, 2/15, 3/19, 3/18, 3/16, 3/14, 4/17, 5/20, 5/19, 5/18, 5/17, 5/16)
+  D2T2SLE.BAM: 6 frames modifiees (cycles/frames: 6/20, 6/19, 6/18, 6/17, 7/20, 7/19)
+Barbarian - Dual Axes : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Barbarian - Great Sword : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Barbarian - Long Sword : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Druid - Club : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Druid - Scythe : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Druid - Staff : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Necromancer - Bone Wand : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Necromancer - Crossbow : 26 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Necromancer - Flail : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Paladin - Great Sword : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Paladin - Long Sword : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Paladin - Mace : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Sorceress - Bow : 26 BAM examines, 4 BAM modifies, 6 frames stockees corrigees.
+  D2S2GU.BAM: 1 frames modifiees (cycles/frames: 4/1)
+  D2S2GUE.BAM: 2 frames modifiees (cycles/frames: 8/1, 8/2)
+  D2S2SL.BAM: 1 frames modifiees (cycles/frames: 4/24)
+  D2S2SLE.BAM: 2 frames modifiees (cycles/frames: 8/24, 8/23)
+Sorceress - Orb : 24 BAM examines, 4 BAM modifies, 6 frames stockees corrigees.
+  D2S1GU.BAM: 1 frames modifiees (cycles/frames: 4/1)
+  D2S1GUE.BAM: 2 frames modifiees (cycles/frames: 8/1, 8/2)
+  D2S1SL.BAM: 1 frames modifiees (cycles/frames: 4/24)
+  D2S1SLE.BAM: 2 frames modifiees (cycles/frames: 8/24, 8/23)
+Sorceress - Staff : 24 BAM examines, 4 BAM modifies, 6 frames stockees corrigees.
+  D2S0GU.BAM: 1 frames modifiees (cycles/frames: 4/1)
+  D2S0GUE.BAM: 2 frames modifiees (cycles/frames: 8/1, 8/2)
+  D2S0SL.BAM: 1 frames modifiees (cycles/frames: 4/24)
+  D2S0SLE.BAM: 2 frames modifiees (cycles/frames: 8/24, 8/23)
+
+Amazon et Assassin : restes de sang deconnectes dans GU/GUE, supprimes.
+Sorceress : petits restes de sang deconnectes dans GU/GUE, supprimes.
+Les armes detachees dans certaines frames GU/GUE, les petits details des vetements et les fragments des morts sont conserves.
+Detection des composants deconnectes sur toutes les frames referencees ; tri conservateur, non une garantie de nettoyage exhaustif.

@@ -1,0 +1,150 @@
+﻿ACTE 4 ET CLASS MOBS - nettoyage des residus
+Analyse de tous les BAM des 18 dossiers.
+Seuls les BAM modifies sont inclus, dans les dossiers d origine.
+Aucune modification de palette, centre, dimension, cycle ou nombre de frames.
+Aucun test en jeu.
+Les superpositions et contours noirs ne sont pas traites ici.
+Les effets, armes, os, lambeaux et ombres ambigus sont conserves par prudence.
+La detection des ilots ne detecte pas les residus connectes au corps.
+
+Corpse Spitter : 24 BAM examines, 7 BAM modifies, 33 frames stockees corrigees.
+  D2CSA1.BAM: 13 frames modifiees (cycles/frames: 1/14, 2/2, 2/3, 2/4, 2/11, 2/14, 2/15, 3/4, 3/5, 3/6, 3/14, 3/16, 5/16)
+  D2CSA1E.BAM: 3 frames modifiees (cycles/frames: 7/14, 8/10, 8/15)
+  D2CSA2.BAM: 2 frames modifiees (cycles/frames: 1/11, 1/12)
+  D2CSA2E.BAM: 4 frames modifiees (cycles/frames: 6/12, 7/4, 7/5, 8/5)
+  D2CSCAE.BAM: 5 frames modifiees (cycles/frames: 7/3, 8/2, 8/4, 8/5, 8/12)
+  D2CSSPE.BAM: 5 frames modifiees (cycles/frames: 7/3, 8/2, 8/4, 8/5, 8/12)
+  D2CSWKE.BAM: 1 frames modifiees (cycles/frames: 8/5)
+Demon : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Diablo : 26 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Izual : 24 BAM examines, 16 BAM modifies, 73 frames stockees corrigees.
+  D222A1.BAM: 6 frames modifiees (cycles/frames: 1/10, 1/13, 2/8, 3/9, 4/12, 5/6)
+  D222A1E.BAM: 5 frames modifiees (cycles/frames: 6/2, 8/4, 8/6, 8/13, 8/14)
+  D222A2.BAM: 6 frames modifiees (cycles/frames: 1/10, 1/13, 2/8, 3/9, 4/12, 5/6)
+  D222A2E.BAM: 5 frames modifiees (cycles/frames: 6/2, 8/4, 8/6, 8/13, 8/14)
+  D222CA.BAM: 10 frames modifiees (cycles/frames: 1/14, 1/15, 2/11, 3/13, 4/12, 5/10, 5/11, 5/12, 5/15, 5/16)
+  D222CAE.BAM: 3 frames modifiees (cycles/frames: 6/16, 8/10, 8/15)
+  D222DEE.BAM: 3 frames modifiees (cycles/frames: 6/5, 6/9, 6/12)
+  D222GH.BAM: 1 frames modifiees (cycles/frames: 2/2)
+  D222GUE.BAM: 3 frames modifiees (cycles/frames: 6/16, 6/12, 6/9)
+  D222SC.BAM: 10 frames modifiees (cycles/frames: 1/14, 1/15, 2/11, 3/13, 4/12, 5/10, 5/11, 5/12, 5/15, 5/16)
+  D222SCE.BAM: 3 frames modifiees (cycles/frames: 6/16, 8/10, 8/15)
+  D222SD.BAM: 1 frames modifiees (cycles/frames: 1/8)
+  D222SLE.BAM: 3 frames modifiees (cycles/frames: 6/5, 6/9, 6/12)
+  D222SP.BAM: 10 frames modifiees (cycles/frames: 1/14, 1/15, 2/11, 3/13, 4/12, 5/10, 5/11, 5/12, 5/15, 5/16)
+  D222SPE.BAM: 3 frames modifiees (cycles/frames: 6/16, 8/10, 8/15)
+  D222WK.BAM: 1 frames modifiees (cycles/frames: 2/8)
+Oblivion Knight Dual Fire : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Oblivion Knight Dual Poison : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Oblivion Knight Electricity : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Storm Caster : 24 BAM examines, 22 BAM modifies, 563 frames stockees corrigees.
+  D2FRA1.BAM: 54 frames modifiees (cycles/frames: 1/1, 1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8, 1/10, 1/11, 1/12, 1/13, 1/14, 2/1, 2/2, 2/3, 2/4, 2/5, 2/6, 2/7, 2/8, 2/12, 2/13, 2/14, 3/1, 3/2, 3/3, 3/4, 3/5, 3/6, 3/8, 3/12, 3/13, 4/1, 4/2, 4/3, 4/4, 4/6, 4/7, 4/8, 4/12, 4/13, 4/14, 5/1, 5/2, 5/3, 5/4, 5/5, 5/7, 5/8, 5/10, 5/12, 5/13, 5/14)
+  D2FRA1E.BAM: 27 frames modifiees (cycles/frames: 6/2, 6/3, 6/6, 6/7, 6/8, 6/12, 6/13, 6/14, 7/1, 7/3, 7/4, 7/7, 7/8, 7/10, 7/12, 7/13, 8/1, 8/2, 8/3, 8/5, 8/6, 8/7, 8/8, 8/9, 8/12, 8/13, 8/14)
+  D2FRA2.BAM: 54 frames modifiees (cycles/frames: 1/1, 1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8, 1/10, 1/11, 1/12, 1/13, 1/14, 2/1, 2/2, 2/3, 2/4, 2/5, 2/6, 2/7, 2/8, 2/12, 2/13, 2/14, 3/1, 3/2, 3/3, 3/4, 3/5, 3/6, 3/8, 3/12, 3/13, 4/1, 4/2, 4/3, 4/4, 4/6, 4/7, 4/8, 4/12, 4/13, 4/14, 5/1, 5/2, 5/3, 5/4, 5/5, 5/7, 5/8, 5/10, 5/12, 5/13, 5/14)
+  D2FRA2E.BAM: 27 frames modifiees (cycles/frames: 6/2, 6/3, 6/6, 6/7, 6/8, 6/12, 6/13, 6/14, 7/1, 7/3, 7/4, 7/7, 7/8, 7/10, 7/12, 7/13, 8/1, 8/2, 8/3, 8/5, 8/6, 8/7, 8/8, 8/9, 8/12, 8/13, 8/14)
+  D2FRCA.BAM: 62 frames modifiees (cycles/frames: 1/1, 1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8, 1/9, 1/10, 1/11, 1/12, 1/13, 1/14, 2/1, 2/3, 2/4, 2/5, 2/7, 2/8, 2/10, 2/11, 2/12, 2/13, 2/14, 3/1, 3/3, 3/4, 3/5, 3/6, 3/7, 3/8, 3/10, 3/11, 3/12, 3/13, 3/14, 4/1, 4/2, 4/4, 4/6, 4/7, 4/8, 4/9, 4/11, 4/12, 4/13, 4/14, 5/1, 5/2, 5/3, 5/4, 5/5, 5/6, 5/7, 5/8, 5/9, 5/10, 5/11, 5/12, 5/13, 5/14)
+  D2FRCAE.BAM: 36 frames modifiees (cycles/frames: 6/1, 6/2, 6/4, 6/6, 6/7, 6/8, 6/10, 6/11, 6/12, 6/13, 6/14, 7/1, 7/3, 7/4, 7/5, 7/6, 7/7, 7/8, 7/9, 7/10, 7/11, 7/12, 7/13, 7/14, 8/2, 8/3, 8/4, 8/5, 8/7, 8/8, 8/9, 8/10, 8/11, 8/12, 8/13, 8/14)
+  D2FRDE.BAM: 1 frames modifiees (cycles/frames: 4/15)
+  D2FRDEE.BAM: 1 frames modifiees (cycles/frames: 6/15)
+  D2FRGH.BAM: 18 frames modifiees (cycles/frames: 1/1, 1/2, 1/3, 1/4, 2/1, 2/3, 2/4, 3/1, 3/2, 3/3, 3/4, 4/1, 4/3, 4/4, 5/1, 5/2, 5/3, 5/4)
+  D2FRGHE.BAM: 12 frames modifiees (cycles/frames: 6/1, 6/2, 6/3, 6/4, 7/1, 7/2, 7/3, 7/4, 8/1, 8/2, 8/3, 8/4)
+  D2FRGU.BAM: 1 frames modifiees (cycles/frames: 4/1)
+  D2FRGUE.BAM: 1 frames modifiees (cycles/frames: 6/1)
+  D2FRSC.BAM: 30 frames modifiees (cycles/frames: 1/1, 1/2, 1/3, 1/5, 1/6, 1/7, 1/8, 2/2, 2/3, 2/4, 2/5, 2/6, 2/7, 2/8, 3/1, 3/2, 3/5, 3/8, 4/1, 4/2, 4/3, 4/7, 4/8, 5/1, 5/2, 5/3, 5/4, 5/5, 5/6, 5/7)
+  D2FRSCE.BAM: 21 frames modifiees (cycles/frames: 6/1, 6/2, 6/3, 6/4, 6/5, 6/6, 6/7, 6/8, 7/1, 7/2, 7/3, 7/5, 7/6, 7/7, 7/8, 8/1, 8/3, 8/4, 8/5, 8/7, 8/8)
+  D2FRSD.BAM: 30 frames modifiees (cycles/frames: 1/1, 1/2, 1/3, 1/5, 1/6, 1/7, 1/8, 2/2, 2/3, 2/4, 2/5, 2/6, 2/7, 2/8, 3/1, 3/2, 3/5, 3/8, 4/1, 4/2, 4/3, 4/7, 4/8, 5/1, 5/2, 5/3, 5/4, 5/5, 5/6, 5/7)
+  D2FRSDE.BAM: 21 frames modifiees (cycles/frames: 6/1, 6/2, 6/3, 6/4, 6/5, 6/6, 6/7, 6/8, 7/1, 7/2, 7/3, 7/5, 7/6, 7/7, 7/8, 8/1, 8/3, 8/4, 8/5, 8/7, 8/8)
+  D2FRSL.BAM: 1 frames modifiees (cycles/frames: 4/15)
+  D2FRSLE.BAM: 1 frames modifiees (cycles/frames: 6/15)
+  D2FRSP.BAM: 62 frames modifiees (cycles/frames: 1/1, 1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8, 1/9, 1/10, 1/11, 1/12, 1/13, 1/14, 2/1, 2/3, 2/4, 2/5, 2/7, 2/8, 2/10, 2/11, 2/12, 2/13, 2/14, 3/1, 3/3, 3/4, 3/5, 3/6, 3/7, 3/8, 3/10, 3/11, 3/12, 3/13, 3/14, 4/1, 4/2, 4/4, 4/6, 4/7, 4/8, 4/9, 4/11, 4/12, 4/13, 4/14, 5/1, 5/2, 5/3, 5/4, 5/5, 5/6, 5/7, 5/8, 5/9, 5/10, 5/11, 5/12, 5/13, 5/14)
+  D2FRSPE.BAM: 36 frames modifiees (cycles/frames: 6/1, 6/2, 6/4, 6/6, 6/7, 6/8, 6/10, 6/11, 6/12, 6/13, 6/14, 7/1, 7/3, 7/4, 7/5, 7/6, 7/7, 7/8, 7/9, 7/10, 7/11, 7/12, 7/13, 7/14, 8/2, 8/3, 8/4, 8/5, 8/7, 8/8, 8/9, 8/10, 8/11, 8/12, 8/13, 8/14)
+  D2FRWK.BAM: 40 frames modifiees (cycles/frames: 1/1, 1/2, 1/3, 1/4, 1/5, 1/6, 1/7, 1/8, 1/9, 2/1, 2/2, 2/3, 2/4, 2/5, 2/6, 2/7, 2/9, 2/10, 3/1, 3/2, 3/3, 3/4, 3/5, 3/6, 3/7, 3/8, 4/2, 4/4, 4/5, 4/7, 4/8, 4/9, 4/10, 5/1, 5/2, 5/3, 5/5, 5/6, 5/7, 5/8)
+  D2FRWKE.BAM: 27 frames modifiees (cycles/frames: 6/1, 6/2, 6/3, 6/4, 6/5, 6/6, 6/7, 6/8, 6/9, 6/10, 7/1, 7/2, 7/3, 7/4, 7/5, 7/6, 7/7, 7/8, 7/9, 8/1, 8/2, 8/3, 8/4, 8/5, 8/7, 8/9, 8/10)
+Vile Child : 24 BAM examines, 13 BAM modifies, 40 frames stockees corrigees.
+  D2VCA1.BAM: 4 frames modifiees (cycles/frames: 2/7, 2/9, 3/7, 4/10)
+  D2VCA1E.BAM: 3 frames modifiees (cycles/frames: 7/10, 8/7, 8/8)
+  D2VCA2.BAM: 4 frames modifiees (cycles/frames: 2/7, 2/9, 3/7, 4/10)
+  D2VCA2E.BAM: 3 frames modifiees (cycles/frames: 7/10, 8/7, 8/8)
+  D2VCCA.BAM: 4 frames modifiees (cycles/frames: 2/7, 2/9, 3/7, 4/10)
+  D2VCCAE.BAM: 3 frames modifiees (cycles/frames: 7/10, 8/7, 8/8)
+  D2VCGH.BAM: 2 frames modifiees (cycles/frames: 1/3, 2/5)
+  D2VCSC.BAM: 4 frames modifiees (cycles/frames: 2/7, 2/9, 3/7, 4/10)
+  D2VCSCE.BAM: 3 frames modifiees (cycles/frames: 7/10, 8/7, 8/8)
+  D2VCSP.BAM: 4 frames modifiees (cycles/frames: 2/7, 2/9, 3/7, 4/10)
+  D2VCSPE.BAM: 3 frames modifiees (cycles/frames: 7/10, 8/7, 8/8)
+  D2VCWK.BAM: 2 frames modifiees (cycles/frames: 5/4, 5/5)
+  D2VCWKE.BAM: 1 frames modifiees (cycles/frames: 8/9)
+Vile Mother : 24 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Bear : 24 BAM examines, 12 BAM modifies, 46 frames stockees corrigees.
+  D2B7A1.BAM: 1 frames modifiees (cycles/frames: 4/6)
+  D2B7A2.BAM: 12 frames modifiees (cycles/frames: 3/15, 3/16, 3/17, 4/17, 5/8, 5/9, 5/10, 5/11, 5/12, 5/13, 5/16, 5/17)
+  D2B7A2E.BAM: 10 frames modifiees (cycles/frames: 6/11, 7/9, 7/10, 7/11, 7/13, 7/15, 7/16, 8/3, 8/4, 8/6)
+  D2B7CA.BAM: 4 frames modifiees (cycles/frames: 1/12, 2/14, 2/15, 3/11)
+  D2B7CAE.BAM: 1 frames modifiees (cycles/frames: 8/12)
+  D2B7DE.BAM: 6 frames modifiees (cycles/frames: 1/12, 2/14, 2/15, 3/11, 4/7, 4/10)
+  D2B7DEE.BAM: 1 frames modifiees (cycles/frames: 8/12)
+  D2B7SC.BAM: 4 frames modifiees (cycles/frames: 1/12, 2/14, 2/15, 3/11)
+  D2B7SCE.BAM: 1 frames modifiees (cycles/frames: 8/12)
+  D2B7SP.BAM: 4 frames modifiees (cycles/frames: 1/12, 2/14, 2/15, 3/11)
+  D2B7SPE.BAM: 1 frames modifiees (cycles/frames: 8/12)
+  D2B7WK.BAM: 1 frames modifiees (cycles/frames: 2/5)
+Blood Golem : 24 BAM examines, 5 BAM modifies, 9 frames stockees corrigees.
+  D2G2A1.BAM: 1 frames modifiees (cycles/frames: 4/10)
+  D2G2A1E.BAM: 3 frames modifiees (cycles/frames: 7/12, 7/13, 8/4)
+  D2G2A2.BAM: 1 frames modifiees (cycles/frames: 4/10)
+  D2G2A2E.BAM: 3 frames modifiees (cycles/frames: 7/12, 7/13, 8/4)
+  D2G2GHE.BAM: 1 frames modifiees (cycles/frames: 8/4)
+Clay golem : 24 BAM examines, 6 BAM modifies, 20 frames stockees corrigees.
+  D2DGA1.BAM: 5 frames modifiees (cycles/frames: 2/10, 2/11, 2/12, 2/13, 3/14)
+  D2DGA1E.BAM: 1 frames modifiees (cycles/frames: 6/11)
+  D2DGA2.BAM: 5 frames modifiees (cycles/frames: 2/10, 2/11, 2/12, 2/13, 3/14)
+  D2DGA2E.BAM: 1 frames modifiees (cycles/frames: 6/11)
+  D2DGWK.BAM: 4 frames modifiees (cycles/frames: 2/3, 2/6, 4/4, 5/4)
+  D2DGWKE.BAM: 4 frames modifiees (cycles/frames: 6/8, 8/2, 8/5, 8/8)
+Fire golem : 24 BAM examines, 3 BAM modifies, 3 frames stockees corrigees.
+  D2G3A1.BAM: 1 frames modifiees (cycles/frames: 4/10)
+  D2G3A2.BAM: 1 frames modifiees (cycles/frames: 4/10)
+  D2G3WKE.BAM: 1 frames modifiees (cycles/frames: 8/5)
+Iron golem : 24 BAM examines, 11 BAM modifies, 39 frames stockees corrigees.
+  D2G4A1.BAM: 8 frames modifiees (cycles/frames: 1/7, 1/14, 3/14, 3/16, 4/8, 4/10, 4/13, 5/10)
+  D2G4A1E.BAM: 4 frames modifiees (cycles/frames: 7/8, 7/9, 7/11, 8/9)
+  D2G4A2.BAM: 8 frames modifiees (cycles/frames: 1/7, 1/14, 3/14, 3/16, 4/8, 4/10, 4/13, 5/10)
+  D2G4A2E.BAM: 4 frames modifiees (cycles/frames: 7/8, 7/9, 7/11, 8/9)
+  D2G4CA.BAM: 2 frames modifiees (cycles/frames: 1/2, 1/4)
+  D2G4DE.BAM: 1 frames modifiees (cycles/frames: 1/10)
+  D2G4SC.BAM: 2 frames modifiees (cycles/frames: 1/2, 1/4)
+  D2G4SD.BAM: 2 frames modifiees (cycles/frames: 1/2, 1/4)
+  D2G4SL.BAM: 2 frames modifiees (cycles/frames: 1/2, 1/4)
+  D2G4SP.BAM: 2 frames modifiees (cycles/frames: 1/2, 1/4)
+  D2G4WK.BAM: 4 frames modifiees (cycles/frames: 2/5, 5/1, 5/4, 5/6)
+Werebear : 29 BAM examines, 0 BAM modifies, 0 frames stockees corrigees.
+Werewolf : 24 BAM examines, 9 BAM modifies, 38 frames stockees corrigees.
+  D240A1.BAM: 8 frames modifiees (cycles/frames: 1/12, 1/13, 2/9, 3/7, 3/9, 3/10, 3/11, 3/12)
+  D240A2.BAM: 9 frames modifiees (cycles/frames: 2/6, 2/10, 2/12, 2/13, 3/6, 3/7, 3/8, 5/12, 5/13)
+  D240A2E.BAM: 2 frames modifiees (cycles/frames: 6/7, 6/9)
+  D240CA.BAM: 4 frames modifiees (cycles/frames: 2/10, 3/2, 3/4, 5/10)
+  D240CAE.BAM: 3 frames modifiees (cycles/frames: 8/7, 8/10, 8/11)
+  D240SC.BAM: 4 frames modifiees (cycles/frames: 2/10, 3/2, 3/4, 5/10)
+  D240SCE.BAM: 3 frames modifiees (cycles/frames: 8/7, 8/10, 8/11)
+  D240WK.BAM: 2 frames modifiees (cycles/frames: 2/3, 2/4)
+  D240WKE.BAM: 3 frames modifiees (cycles/frames: 6/4, 7/7, 7/8)
+Wolf : 24 BAM examines, 13 BAM modifies, 54 frames stockees corrigees.
+  D2WOCA.BAM: 6 frames modifiees (cycles/frames: 2/14, 2/16, 3/12, 3/13, 3/14, 4/17)
+  D2WOCAE.BAM: 4 frames modifiees (cycles/frames: 7/4, 7/17, 7/19, 8/16)
+  D2WODE.BAM: 10 frames modifiees (cycles/frames: 2/5, 3/5, 3/6, 4/5, 4/10, 4/11, 4/12, 4/13, 4/14, 4/15)
+  D2WOGH.BAM: 1 frames modifiees (cycles/frames: 3/6)
+  D2WOGHE.BAM: 5 frames modifiees (cycles/frames: 6/12, 7/2, 7/4, 7/7, 7/9)
+  D2WOGU.BAM: 1 frames modifiees (cycles/frames: 4/12)
+  D2WOSC.BAM: 6 frames modifiees (cycles/frames: 2/14, 2/16, 3/12, 3/13, 3/14, 4/17)
+  D2WOSCE.BAM: 4 frames modifiees (cycles/frames: 7/4, 7/17, 7/19, 8/16)
+  D2WOSL.BAM: 1 frames modifiees (cycles/frames: 4/5)
+  D2WOSP.BAM: 6 frames modifiees (cycles/frames: 2/14, 2/16, 3/12, 3/13, 3/14, 4/17)
+  D2WOSPE.BAM: 4 frames modifiees (cycles/frames: 7/4, 7/17, 7/19, 8/16)
+  D2WOWK.BAM: 1 frames modifiees (cycles/frames: 3/6)
+  D2WOWKE.BAM: 5 frames modifiees (cycles/frames: 6/12, 7/2, 7/4, 7/7, 7/9)
+
+Storm Caster : suppression des petits ilots sombres hors silhouette, sans toucher aux ilots internes, ni a la palette.
+Demon, Diablo et Oblivion Knights : les pointes des ailes, armes, tissus et effets relies visuellement a la creature sont conserves.
+Bear, Blood Golem, Fire golem : transformation, gouttelettes et flammes legitimes conservees.
+Werebear : elements de BAM inventaire conserves.
+Detection des composants deconnectes sur toutes les frames referencees ; tri conservateur, non une garantie de nettoyage exhaustif.

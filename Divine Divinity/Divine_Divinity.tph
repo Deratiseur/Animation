@@ -1,0 +1,3292 @@
+/////////////////////////////////////////////////////
+/////////////////////  Animaux  /////////////////////
+/////////////////////////////////////////////////////
+
+// Bat (DDBA)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Bat~ UNLESS ~DD_Bat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals/Bat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals/Bat~  ~override~
+
+// Boar - Common (DD6S)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Boar_Common~ UNLESS ~DD_Boar_Common$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals/Boar - Common.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals/Boar - Common~  ~override~
+
+// Dog - Grey (DD07)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dog_Grey~ UNLESS ~DD_Dog_Grey$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals/Dog - Grey.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals/Dog - Grey~  ~override~
+
+// Dog - Reddish Brown (DD05)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dog_Reddish_Brown~ UNLESS ~DD_Dog_Reddish_Brown$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals/Dog - Reddish Brown.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals/Dog - Reddish Brown~  ~override~
+
+// Dog - Tan (DD06)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dog_Tan~ UNLESS ~DD_Dog_Tan$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals/Dog - Tan.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals/Dog - Tan~  ~override~
+
+/////////////////////////////////////////////////////
+////////////////  Animaux d'ambiance  ///////////////
+/////////////////////////////////////////////////////
+
+// Bird - Eagle (DDBR)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Bird_Eagle~ UNLESS ~DD_Bird_Eagle$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Bird - Eagle.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Bird - Eagle~  ~override~
+
+// Bird - Seagull (DDBD)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Bird_Seagull~ UNLESS ~DD_Bird_Seagull$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Bird - Seagull.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Bird - Seagull~  ~override~
+
+// Butterfly - Blue (DDBF)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Butterfly_Blue~ UNLESS ~DD_Butterfly_Blue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Butterfly - Blue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Butterfly - Blue~  ~override~
+
+// Butterfly - Orange (DDBH)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Butterfly_Orange~ UNLESS ~DD_Butterfly_Orange$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Butterfly - Orange.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Butterfly - Orange~  ~override~
+
+// Cat (DD01)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Cat~ UNLESS ~DD_Cat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Cat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Cat~  ~override~
+
+// Chicken - Brown (DD02)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Chicken_Brown~ UNLESS ~DD_Chicken_Brown$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Chicken - Brown.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Chicken - Brown~  ~override~
+
+// Chicken - White (DD03)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Chicken_White~ UNLESS ~DD_Chicken_White$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Chicken - White.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Chicken - White~  ~override~
+
+// Cow (DD04)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Cow~ UNLESS ~DD_Cow$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Cow.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Cow~  ~override~
+
+// Dragonfly (DDDF)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dragonfly~ UNLESS ~DD_Dragonfly$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Dragonfly.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Dragonfly~  ~override~
+
+// Pig (DD08)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Pig~ UNLESS ~DD_Pig$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Pig.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Pig~  ~override~
+
+// Rat (DD0B)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Rat~ UNLESS ~DD_Rat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Rat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Rat~  ~override~
+
+// Wisp (DDWI)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xD000 slotMax = 0xDFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Wisp~ UNLESS ~DD_Wisp$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Wisp.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Animals - Ambiant/Wisp~  ~override~
+
+/////////////////////////////////////////////////////
+//////////////////  Bêtes géantes  //////////////////
+/////////////////////////////////////////////////////
+
+// Bee (DDB1)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Bee~ UNLESS ~DD_Bee$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Bee.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Bee~  ~override~
+
+// Bee green (DDB3)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Bee_green~ UNLESS ~DD_Bee_green$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Bee green.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Bee green~  ~override~
+
+// Bee smaller (DDB2)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Bee_smaller~ UNLESS ~DD_Bee_smaller$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Bee smaller.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Bee smaller~  ~override~
+
+// Beetle (DDBE)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Beetle~ UNLESS ~DD_Beetle$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Beetle.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Beetle~  ~override~
+
+// Boar (DDBO)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Boar~ UNLESS ~DD_Boar$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Boar.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Boar~  ~override~
+
+// Boar - Mutated (DDBM)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Boar_Mutated~ UNLESS ~DD_Boar_Mutated$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Boar - Mutated.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Boar - Mutated~  ~override~
+
+// Lobster (DDLO)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Lobster~ UNLESS ~DD_Lobster$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Lobster.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Lobster~  ~override~
+
+// Scorpion (DDSC)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Scorpion~ UNLESS ~DD_Scorpion$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Scorpion.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Scorpion~  ~override~
+
+// Scorpion - Steel (DDSS)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Scorpion_Steel~ UNLESS ~DD_Scorpion_Steel$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Scorpion - Steel.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Scorpion - Steel~  ~override~
+
+// Snake - Green (DDS1)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Snake_Green~ UNLESS ~DD_Snake_Green$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Snake - Green.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Snake - Green~  ~override~
+
+// Snake - Red (DDS2)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Snake_Red~ UNLESS ~DD_Snake_Red$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Snake - Red.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Snake - Red~  ~override~
+
+// Spider (DD2Q)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Spider~ UNLESS ~DD_Spider$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Spider.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Spider~  ~override~
+
+// Spider - Mutated (DD2R)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Spider_Mutated~ UNLESS ~DD_Spider_Mutated$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Spider - Mutated.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Spider - Mutated~  ~override~
+
+// Spider - Small (DD0C)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Spider_Small~ UNLESS ~DD_Spider_Small$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Spider - Small.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Spider - Small~  ~override~
+
+// Toad (DDT1)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Toad~ UNLESS ~DD_Toad$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Toad.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Toad~  ~override~
+
+// Toad - Mutated (DDT2)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Toad_Mutated~ UNLESS ~DD_Toad_Mutated$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Toad - Mutated.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Toad - Mutated~  ~override~
+
+// Wasp - Blue (DDW2)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Wasp_Blue~ UNLESS ~DD_Wasp_Blue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Wasp - Blue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Wasp - Blue~  ~override~
+
+// Wasp - Yellow (DDW1)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Wasp_Yellow~ UNLESS ~DD_Wasp_Yellow$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Wasp - Yellow.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Giant beast/Wasp - Yellow~  ~override~
+
+/////////////////////////////////////////////////////
+////////////////////  Humanoïdes  ///////////////////
+/////////////////////////////////////////////////////
+
+// Archer (DD0D)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Archer~ UNLESS ~DD_Archer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Archer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Archer~  ~override~
+
+// Assassin - Blue (DD0F)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Assassin_Blue~ UNLESS ~DD_Assassin_Blue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Assassin - Blue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Assassin - Blue~  ~override~
+
+// Assassin - Female (DD0H)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Assassin_Female~ UNLESS ~DD_Assassin_Female$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Assassin - Female.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Assassin - Female~  ~override~
+
+// Assassin - Purple (DD0G)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Assassin_Purple~ UNLESS ~DD_Assassin_Purple$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Assassin - Purple.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Assassin - Purple~  ~override~
+
+// Assassin - Red (DD0E)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Assassin_Red~ UNLESS ~DD_Assassin_Red$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Assassin - Red.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Assassin - Red~  ~override~
+
+// Boss - Iona (DD0I)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Boss_Iona~ UNLESS ~DD_Boss_Iona$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Boss - Iona.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Boss - Iona~  ~override~
+
+// Boss - Josephina (DD0J)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Boss_Josephina~ UNLESS ~DD_Boss_Josephina$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Boss - Josephina.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Boss - Josephina~  ~override~
+
+// Brigand - Bald Clubman (DD0M)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Brigand_Bald_Clubman~ UNLESS ~DD_Brigand_Bald_Clubman$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Brigand - Bald Clubman.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Brigand - Bald Clubman~  ~override~
+
+// Brigand - Bare-Chested (DD0P)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Brigand_Bare_Chested~ UNLESS ~DD_Brigand_Bare_Chested$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Brigand - Bare-Chested.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Brigand - Bare-Chested~  ~override~
+
+// Brigand - Blue Cap (DD0K)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Brigand_Blue_Cap~ UNLESS ~DD_Brigand_Blue_Cap$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Brigand - Blue Cap.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Brigand - Blue Cap~  ~override~
+
+// Brigand - Blue Vest (DD0L)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Brigand_Blue_Vest~ UNLESS ~DD_Brigand_Blue_Vest$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Brigand - Blue Vest.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Brigand - Blue Vest~  ~override~
+
+// Brigand - Long-Haired Clubman (DD0N)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Brigand_Long_Haired_Clubman~ UNLESS ~DD_Brigand_Long_Haired_Clubman$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Brigand - Long-Haired Clubman.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Brigand - Long-Haired Clubman~  ~override~
+
+// Brigand - Swordsman (DD0O)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Brigand_Swordsman~ UNLESS ~DD_Brigand_Swordsman$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Brigand - Swordsman.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Brigand - Swordsman~  ~override~
+
+// Dwarf - Captain (DD0Q)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dwarf_Captain~ UNLESS ~DD_Dwarf_Captain$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf - Captain.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf - Captain~  ~override~
+
+// Dwarf - King (DD0R)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dwarf_King~ UNLESS ~DD_Dwarf_King$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf - King.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf - King~  ~override~
+
+// Dwarf - Lieutenant (DD0S)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dwarf_Lieutenant~ UNLESS ~DD_Dwarf_Lieutenant$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf - Lieutenant.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf - Lieutenant~  ~override~
+
+// Dwarf - Mage (DD0T)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dwarf_Mage~ UNLESS ~DD_Dwarf_Mage$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf - Mage.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf - Mage~  ~override~
+
+// Dwarf Warrior - Black Armor (DD0X)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dwarf_Warrior_Black_Armor~ UNLESS ~DD_Dwarf_Warrior_Black_Armor$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf Warrior - Black Armor.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf Warrior - Black Armor~  ~override~
+
+// Dwarf Warrior - Blue and Gold (DD0W)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dwarf_Warrior_Blue_and_Gold~ UNLESS ~DD_Dwarf_Warrior_Blue_and_Gold$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf Warrior - Blue and Gold.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf Warrior - Blue and Gold~  ~override~
+
+// Dwarf Warrior - Leather (DD0U)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dwarf_Warrior_Leather~ UNLESS ~DD_Dwarf_Warrior_Leather$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf Warrior - Leather.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf Warrior - Leather~  ~override~
+
+// Dwarf Warrior - Red (DD0V)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dwarf_Warrior_Red~ UNLESS ~DD_Dwarf_Warrior_Red$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf Warrior - Red.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Dwarf Warrior - Red~  ~override~
+
+// Elf Archer - Cloaked (DD10)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Elf_Archer_Cloaked~ UNLESS ~DD_Elf_Archer_Cloaked$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Elf Archer - Cloaked.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Elf Archer - Cloaked~  ~override~
+
+// Elf Archer - Green Female (DD13)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Elf_Archer_Green_Female~ UNLESS ~DD_Elf_Archer_Green_Female$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Elf Archer - Green Female.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Elf Archer - Green Female~  ~override~
+
+// Elf Archer - Green Tunic (DD11)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Elf_Archer_Green_Tunic~ UNLESS ~DD_Elf_Archer_Green_Tunic$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Elf Archer - Green Tunic.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Elf Archer - Green Tunic~  ~override~
+
+// Elf Archer - Helmeted (DD14)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Elf_Archer_Helmeted~ UNLESS ~DD_Elf_Archer_Helmeted$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Elf Archer - Helmeted.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Elf Archer - Helmeted~  ~override~
+
+// Elf Archer - Leather (DD12)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Elf_Archer_Leather~ UNLESS ~DD_Elf_Archer_Leather$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Elf Archer - Leather.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Elf Archer - Leather~  ~override~
+
+// Elf Archer - Light Tunic (DD0Y)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Elf_Archer_Light_Tunic~ UNLESS ~DD_Elf_Archer_Light_Tunic$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Elf Archer - Light Tunic.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Elf Archer - Light Tunic~  ~override~
+
+// Elf Archer - Red Tunic (DD0Z)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Elf_Archer_Red_Tunic~ UNLESS ~DD_Elf_Archer_Red_Tunic$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Elf Archer - Red Tunic.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Elf Archer - Red Tunic~  ~override~
+
+// Engeneer (DD15)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Engeneer~ UNLESS ~DD_Engeneer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Engeneer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Engeneer~  ~override~
+
+// Evil Mage - Green (DD16)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Evil_Mage_Green~ UNLESS ~DD_Evil_Mage_Green$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Evil Mage - Green.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Evil Mage - Green~  ~override~
+
+// Evil Mage - Red (DD17)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Evil_Mage_Red~ UNLESS ~DD_Evil_Mage_Red$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Evil Mage - Red.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Evil Mage - Red~  ~override~
+
+// Executioner (DD18)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Executioner~ UNLESS ~DD_Executioner$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Executioner.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Executioner~  ~override~
+
+// Guard - Archer (DD1B)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Guard_Archer~ UNLESS ~DD_Guard_Archer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Guard - Archer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Guard - Archer~  ~override~
+
+// Guard - Halberd (DD1A)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Guard_Halberd~ UNLESS ~DD_Guard_Halberd$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Guard - Halberd.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Guard - Halberd~  ~override~
+
+// Guard - Sword (DD19)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Guard_Sword~ UNLESS ~DD_Guard_Sword$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Guard - Sword.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Guard - Sword~  ~override~
+
+// Guard - Sword and shield (DD1C)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Guard_Sword_and_shield~ UNLESS ~DD_Guard_Sword_and_shield$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Guard - Sword and shield.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Guard - Sword and shield~  ~override~
+
+// Knight - Archer (DD1G)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Knight_Archer~ UNLESS ~DD_Knight_Archer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Knight - Archer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Knight - Archer~  ~override~
+
+// Knight - Black (DD1I)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Knight_Black~ UNLESS ~DD_Knight_Black$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Knight - Black.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Knight - Black~  ~override~
+
+// Knight - Golden (DD1H)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Knight_Golden~ UNLESS ~DD_Knight_Golden$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Knight - Golden.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Knight - Golden~  ~override~
+
+// Knight - Halberd (DD1F)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Knight_Halberd~ UNLESS ~DD_Knight_Halberd$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Knight - Halberd.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Knight - Halberd~  ~override~
+
+// Knight - Sword and shield (DD1E)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Knight_Sword_and_shield~ UNLESS ~DD_Knight_Sword_and_shield$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Knight - Sword and shield.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Knight - Sword and shield~  ~override~
+
+// Lizard (DD1K)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Lizard~ UNLESS ~DD_Lizard$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard~  ~override~
+
+// Lizard - Dragon Assassin (DD1N)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Lizard_Dragon_Assassin~ UNLESS ~DD_Lizard_Dragon_Assassin$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard - Dragon Assassin.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard - Dragon Assassin~  ~override~
+
+// Lizard - Dragon Warrior (DD1O)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Lizard_Dragon_Warrior~ UNLESS ~DD_Lizard_Dragon_Warrior$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard - Dragon Warrior.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard - Dragon Warrior~  ~override~
+
+// Lizard - Fanatic (DD1P)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Lizard_Fanatic~ UNLESS ~DD_Lizard_Fanatic$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard - Fanatic.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard - Fanatic~  ~override~
+
+// Lizard - Lightning (DD1Q)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Lizard_Lightning~ UNLESS ~DD_Lizard_Lightning$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard - Lightning.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard - Lightning~  ~override~
+
+// Lizard - Lord (DD1R)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Lizard_Lord~ UNLESS ~DD_Lizard_Lord$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard - Lord.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard - Lord~  ~override~
+
+// Lizard - Thunder (DD1S)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Lizard_Thunder~ UNLESS ~DD_Lizard_Thunder$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard - Thunder.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard - Thunder~  ~override~
+
+// Lizard Archmage - Blue (DD1M)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Lizard_Archmage_Blue~ UNLESS ~DD_Lizard_Archmage_Blue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard Archmage - Blue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard Archmage - Blue~  ~override~
+
+// Lizard Archmage - Purple (DD1L)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Lizard_Archmage_Purple~ UNLESS ~DD_Lizard_Archmage_Purple$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard Archmage - Purple.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Lizard Archmage - Purple~  ~override~
+
+// Orc - Berserk Warrior (DD1T)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Orc_Berserk_Warrior~ UNLESS ~DD_Orc_Berserk_Warrior$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Berserk Warrior.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Berserk Warrior~  ~override~
+
+// Orc - Crossbow (DD1U)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Orc_Crossbow~ UNLESS ~DD_Orc_Crossbow$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Crossbow.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Crossbow~  ~override~
+
+// Orc - Drummer (DD1V)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Orc_Drummer~ UNLESS ~DD_Orc_Drummer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Drummer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Drummer~  ~override~
+
+// Orc - Giant (DD1W)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Orc_Giant~ UNLESS ~DD_Orc_Giant$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Giant.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Giant~  ~override~
+
+// Orc - Heavy (DD1X)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Orc_Heavy~ UNLESS ~DD_Orc_Heavy$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Heavy.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Heavy~  ~override~
+
+// Orc - Leader (DD1Y)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Orc_Leader~ UNLESS ~DD_Orc_Leader$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Leader.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Leader~  ~override~
+
+// Orc - Shaman (DD1Z)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Orc_Shaman~ UNLESS ~DD_Orc_Shaman$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Shaman.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Shaman~  ~override~
+
+// Orc - Warlord (DD20)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Orc_Warlord~ UNLESS ~DD_Orc_Warlord$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Warlord.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Orc - Warlord~  ~override~
+
+// Paladin (DD22)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Paladin~ UNLESS ~DD_Paladin$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Paladin.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Paladin~  ~override~
+
+// Rogue (DD23)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Rogue~ UNLESS ~DD_Rogue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Rogue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Rogue~  ~override~
+
+// Thug - Crossbow (DD24)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Thug_Crossbow~ UNLESS ~DD_Thug_Crossbow$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Thug - Crossbow.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Thug - Crossbow~  ~override~
+
+// Thug - Scythe (DD25)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Thug_Scythe~ UNLESS ~DD_Thug_Scythe$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Thug - Scythe.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Thug - Scythe~  ~override~
+
+// Thug - Sword and Shield (DD26)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Thug_Sword_and_Shield~ UNLESS ~DD_Thug_Sword_and_Shield$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Thug - Sword and Shield.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Thug - Sword and Shield~  ~override~
+
+// Thug - Two-Handed Sword (DD27)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Thug_Two_Handed_Sword~ UNLESS ~DD_Thug_Two_Handed_Sword$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Thug - Two-Handed Sword.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Thug - Two-Handed Sword~  ~override~
+
+// Witch (DD28)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Witch~ UNLESS ~DD_Witch$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Witch.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Witch~  ~override~
+
+// Wizard (DD29)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Wizard~ UNLESS ~DD_Wizard$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Wizard.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Wizard~  ~override~
+
+/////////////////////////////////////////////////////
+/////////////////////  Monstres  ////////////////////
+/////////////////////////////////////////////////////
+
+// Cyrion (DD2L)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Cyrion~ UNLESS ~DD_Cyrion$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Cyrion.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Cyrion~  ~override~
+
+// Dragon (DD2A)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dragon~ UNLESS ~DD_Dragon$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Dragon.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Dragon~  ~override~
+
+// Dragonrider - Blue (DD2B)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dragonrider_Blue~ UNLESS ~DD_Dragonrider_Blue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Dragonrider - Blue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Dragonrider - Blue~  ~override~
+
+// Dragonrider - Green (DD2C)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dragonrider_Green~ UNLESS ~DD_Dragonrider_Green$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Dragonrider - Green.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Dragonrider - Green~  ~override~
+
+// Dragonrider - Red (DD2D)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dragonrider_Red~ UNLESS ~DD_Dragonrider_Red$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Dragonrider - Red.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Dragonrider - Red~  ~override~
+
+// Dragonrider - White (DD2E)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Dragonrider_White~ UNLESS ~DD_Dragonrider_White$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Dragonrider - White.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Dragonrider - White~  ~override~
+
+// Eyeball (DD2F)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Eyeball~ UNLESS ~DD_Eyeball$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Eyeball.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Eyeball~  ~override~
+
+// Gargoyle - Crystal (DDGC)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Gargoyle_Crystal~ UNLESS ~DD_Gargoyle_Crystal$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Gargoyle - Crystal.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Gargoyle - Crystal~  ~override~
+
+// Gargoyle - Gold (DDGG)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Gargoyle_Gold~ UNLESS ~DD_Gargoyle_Gold$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Gargoyle - Gold.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Gargoyle - Gold~  ~override~
+
+// Gargoyle - Stone (DDGS)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Gargoyle_Stone~ UNLESS ~DD_Gargoyle_Stone$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Gargoyle - Stone.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Gargoyle - Stone~  ~override~
+
+// Gargoyle Guardian - Crystal (DDGQ)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Gargoyle_Guardian_Crystal~ UNLESS ~DD_Gargoyle_Guardian_Crystal$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Gargoyle Guardian - Crystal.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Gargoyle Guardian - Crystal~  ~override~
+
+// Gargoyle Guardian - Gold (DDGU)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Gargoyle_Guardian_Gold~ UNLESS ~DD_Gargoyle_Guardian_Gold$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Gargoyle Guardian - Gold.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Gargoyle Guardian - Gold~  ~override~
+
+// Gargoyle Guardian - Pale (DDGA)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Gargoyle_Guardian_Pale~ UNLESS ~DD_Gargoyle_Guardian_Pale$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Gargoyle Guardian - Pale.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Gargoyle Guardian - Pale~  ~override~
+
+// Imp (DD2G)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Imp~ UNLESS ~DD_Imp$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Imp.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Imp~  ~override~
+
+// Imp - Chieftain (DD2H)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Imp_Chieftain~ UNLESS ~DD_Imp_Chieftain$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Imp - Chieftain.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Imp - Chieftain~  ~override~
+
+// Imp - Mage (DD2I)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Imp_Mage~ UNLESS ~DD_Imp_Mage$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Imp - Mage.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Imp - Mage~  ~override~
+
+// Imp - Raider (DD2J)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Imp_Raider~ UNLESS ~DD_Imp_Raider$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Imp - Raider.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Imp - Raider~  ~override~
+
+// Imp - Shaman (DD2K)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Imp_Shaman~ UNLESS ~DD_Imp_Shaman$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Imp - Shaman.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Imp - Shaman~  ~override~
+
+// Sand Demon (DD2M)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Sand_Demon~ UNLESS ~DD_Sand_Demon$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Sand Demon.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Sand Demon~  ~override~
+
+// Sand Devil (DD2N)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Sand_Devil~ UNLESS ~DD_Sand_Devil$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Sand Devil.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Sand Devil~  ~override~
+
+// Sand Horror (DD2O)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Sand_Horror~ UNLESS ~DD_Sand_Horror$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Sand Horror.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Sand Horror~  ~override~
+
+// Sand Minion (DD2P)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Sand_Minion~ UNLESS ~DD_Sand_Minion$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Sand Minion.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Sand Minion~  ~override~
+
+// Succubus (DD2S)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Succubus~ UNLESS ~DD_Succubus$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Succubus.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Succubus~  ~override~
+
+// Troll - Brown (DD2T)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Troll_Brown~ UNLESS ~DD_Troll_Brown$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Troll - Brown.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Troll - Brown~  ~override~
+
+// Troll - Grey (DD2U)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Troll_Grey~ UNLESS ~DD_Troll_Grey$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Troll - Grey.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Monsters/Troll - Grey~  ~override~
+
+/////////////////////////////////////////////////////
+//////////////////  Morts-vivants  //////////////////
+/////////////////////////////////////////////////////
+
+// Deathknight - Black (DD5V)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Deathknight_Black~ UNLESS ~DD_Deathknight_Black$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Deathknight - Black.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Deathknight - Black~  ~override~
+
+// Deathknight - Red (DD5U)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Deathknight_Red~ UNLESS ~DD_Deathknight_Red$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Deathknight - Red.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Deathknight - Red~  ~override~
+
+// Deathlord - Double-Bladed Axe (DD5X)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Deathlord_Double_Bladed_Axe~ UNLESS ~DD_Deathlord_Double_Bladed_Axe$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Deathlord - Double-Bladed Axe.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Deathlord - Double-Bladed Axe~  ~override~
+
+// Deathlord - Single-Bladed Axe (DD5W)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Deathlord_Single_Bladed_Axe~ UNLESS ~DD_Deathlord_Single_Bladed_Axe$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Deathlord - Single-Bladed Axe.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Deathlord - Single-Bladed Axe~  ~override~
+
+// Demon Skeleton - Fallen Warlord (DD68)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Demon_Skeleton_Fallen_Warlord~ UNLESS ~DD_Demon_Skeleton_Fallen_Warlord$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Demon Skeleton - Fallen Warlord.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Demon Skeleton - Fallen Warlord~  ~override~
+
+// Demon Skeleton - Infernal Conjurer (DD6C)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Demon_Skeleton_Infernal_Conjurer~ UNLESS ~DD_Demon_Skeleton_Infernal_Conjurer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Demon Skeleton - Infernal Conjurer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Demon Skeleton - Infernal Conjurer~  ~override~
+
+// Demon Skeleton - Infernal Lord (DD6D)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Demon_Skeleton_Infernal_Lord~ UNLESS ~DD_Demon_Skeleton_Infernal_Lord$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Demon Skeleton - Infernal Lord.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Demon Skeleton - Infernal Lord~  ~override~
+
+// Demon Skeleton - Lord (DD6G)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Demon_Skeleton_Lord~ UNLESS ~DD_Demon_Skeleton_Lord$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Demon Skeleton - Lord.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Demon Skeleton - Lord~  ~override~
+
+// Demon Skeleton - Steel Conjurer (DD6I)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Demon_Skeleton_Steel_Conjurer~ UNLESS ~DD_Demon_Skeleton_Steel_Conjurer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Demon Skeleton - Steel Conjurer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Demon Skeleton - Steel Conjurer~  ~override~
+
+// Demon Skeleton - Steel Lord (DD6K)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Demon_Skeleton_Steel_Lord~ UNLESS ~DD_Demon_Skeleton_Steel_Lord$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Demon Skeleton - Steel Lord.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Demon Skeleton - Steel Lord~  ~override~
+
+// Ghost (DD5Y)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Ghost~ UNLESS ~DD_Ghost$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Ghost.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Ghost~  ~override~
+
+// Ghoul (DD5Z)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Ghoul~ UNLESS ~DD_Ghoul$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Ghoul.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Ghoul~  ~override~
+
+// Ghoul - Greater (DD60)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Ghoul_Greater~ UNLESS ~DD_Ghoul_Greater$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Ghoul - Greater.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Ghoul - Greater~  ~override~
+
+// Ghoul - Lord (DD61)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Ghoul_Lord~ UNLESS ~DD_Ghoul_Lord$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Ghoul - Lord.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Ghoul - Lord~  ~override~
+
+// Ghoul - Vampiric (DD62)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Ghoul_Vampiric~ UNLESS ~DD_Ghoul_Vampiric$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Ghoul - Vampiric.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Ghoul - Vampiric~  ~override~
+
+// Infernal Zombie - Armored (DDZJ)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Infernal_Zombie_Armored~ UNLESS ~DD_Infernal_Zombie_Armored$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Infernal Zombie - Armored.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Infernal Zombie - Armored~  ~override~
+
+// Infernal Zombie - Unarmored (DDZI)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Infernal_Zombie_Unarmored~ UNLESS ~DD_Infernal_Zombie_Unarmored$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Infernal Zombie - Unarmored.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Infernal Zombie - Unarmored~  ~override~
+
+// Insane Skeleton - Polearm (DD6E)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Insane_Skeleton_Polearm~ UNLESS ~DD_Insane_Skeleton_Polearm$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Insane Skeleton - Polearm.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Insane Skeleton - Polearm~  ~override~
+
+// Insane Skeleton - Sword (DD6F)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Insane_Skeleton_Sword~ UNLESS ~DD_Insane_Skeleton_Sword$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Insane Skeleton - Sword.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Insane Skeleton - Sword~  ~override~
+
+// Lich (DD64)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Lich~ UNLESS ~DD_Lich$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Lich.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Lich~  ~override~
+
+// Mummy (DD65)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Mummy~ UNLESS ~DD_Mummy$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Mummy.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Mummy~  ~override~
+
+// Mummy - Golden (DD66)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Mummy_Golden~ UNLESS ~DD_Mummy_Golden$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Mummy - Golden.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Mummy - Golden~  ~override~
+
+// Skeleton - Archer (DD67)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Skeleton_Archer~ UNLESS ~DD_Skeleton_Archer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Archer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Archer~  ~override~
+
+// Skeleton - Fallen Warrior (DD69)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Skeleton_Fallen_Warrior~ UNLESS ~DD_Skeleton_Fallen_Warrior$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Fallen Warrior.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Fallen Warrior~  ~override~
+
+// Skeleton - Guardian Archer (DD6A)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Skeleton_Guardian_Archer~ UNLESS ~DD_Skeleton_Guardian_Archer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Guardian Archer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Guardian Archer~  ~override~
+
+// Skeleton - Guardian Warrior (DD6B)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Skeleton_Guardian_Warrior~ UNLESS ~DD_Skeleton_Guardian_Warrior$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Guardian Warrior.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Guardian Warrior~  ~override~
+
+// Skeleton - Steel Archer (DD6H)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Skeleton_Steel_Archer~ UNLESS ~DD_Skeleton_Steel_Archer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Steel Archer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Steel Archer~  ~override~
+
+// Skeleton - Steel Guardian (DD6J)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Skeleton_Steel_Guardian~ UNLESS ~DD_Skeleton_Steel_Guardian$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Steel Guardian.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Steel Guardian~  ~override~
+
+// Skeleton - Steel Marksman (DD6L)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Skeleton_Steel_Marksman~ UNLESS ~DD_Skeleton_Steel_Marksman$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Steel Marksman.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Steel Marksman~  ~override~
+
+// Skeleton - Steel Warrior (DD6M)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Skeleton_Steel_Warrior~ UNLESS ~DD_Skeleton_Steel_Warrior$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Steel Warrior.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Skeleton - Steel Warrior~  ~override~
+
+// Spectre - Lord (DD6N)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Spectre_Lord~ UNLESS ~DD_Spectre_Lord$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Spectre - Lord.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Spectre - Lord~  ~override~
+
+// Undead - Lord (DD6O)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Undead_Lord~ UNLESS ~DD_Undead_Lord$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Undead - Lord.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Undead - Lord~  ~override~
+
+// Vampire - Red (DD6P)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Vampire_Red~ UNLESS ~DD_Vampire_Red$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Vampire - Red.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Vampire - Red~  ~override~
+
+// Wraith (DD6R)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Wraith~ UNLESS ~DD_Wraith$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Wraith.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Wraith~  ~override~
+
+// Zombie - Armored (DDZ2)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Zombie_Armored~ UNLESS ~DD_Zombie_Armored$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Zombie - Armored.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Zombie - Armored~  ~override~
+
+// Zombie - Spiked (DDZ3)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Zombie_Spiked~ UNLESS ~DD_Zombie_Spiked$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Zombie - Spiked.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Zombie - Spiked~  ~override~
+
+// Zombie - Unarmored (DDZ1)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Zombie_Unarmored~ UNLESS ~DD_Zombie_Unarmored$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Zombie - Unarmored.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Undead/Zombie - Unarmored~  ~override~
+
+/////////////////////////////////////////////////////
+///////////////////////  PNJ  ///////////////////////
+/////////////////////////////////////////////////////
+
+// NPC - Archer (DD5N)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Archer~ UNLESS ~DD_NPC_Archer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Archer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Archer~  ~override~
+
+// NPC - Armored Man - Dark (DD5K)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Armored_Man_Dark~ UNLESS ~DD_NPC_Armored_Man_Dark$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Armored Man - Dark.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Armored Man - Dark~  ~override~
+
+// NPC - Armored Woman (DD3F)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Armored_Woman~ UNLESS ~DD_NPC_Armored_Woman$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Armored Woman.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Armored Woman~  ~override~
+
+// NPC - Blacksmith - Hammer (DD3Z)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Blacksmith_Hammer~ UNLESS ~DD_NPC_Blacksmith_Hammer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Blacksmith - Hammer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Blacksmith - Hammer~  ~override~
+
+// NPC - Clapping Man (DD4I)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Clapping_Man~ UNLESS ~DD_NPC_Clapping_Man$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Clapping Man.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Clapping Man~  ~override~
+
+// NPC - Commoner - Brown Robe (DD52)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Brown_Robe~ UNLESS ~DD_NPC_Commoner_Brown_Robe$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner - Brown Robe.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner - Brown Robe~  ~override~
+
+// NPC - Commoner - Red Robe and Hat (DD4P)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Red_Robe_and_Hat~ UNLESS ~DD_NPC_Commoner_Red_Robe_and_Hat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner - Red Robe and Hat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner - Red Robe and Hat~  ~override~
+
+// NPC - Commoner Female - Blue (DD3J)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Blue~ UNLESS ~DD_NPC_Commoner_Female_Blue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Blue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Blue~  ~override~
+
+// NPC - Commoner Female - Blue Dress (DD4G)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Blue_Dress~ UNLESS ~DD_NPC_Commoner_Female_Blue_Dress$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Blue Dress.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Blue Dress~  ~override~
+
+// NPC - Commoner Female - Brown (DD49)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Brown~ UNLESS ~DD_NPC_Commoner_Female_Brown$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Brown.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Brown~  ~override~
+
+// NPC - Commoner Female - Burgundy (DD3W)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Burgundy~ UNLESS ~DD_NPC_Commoner_Female_Burgundy$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Burgundy.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Burgundy~  ~override~
+
+// NPC - Commoner Female - Burgundy Dress (DD4L)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Burgundy_Dress~ UNLESS ~DD_NPC_Commoner_Female_Burgundy_Dress$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Burgundy Dress.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Burgundy Dress~  ~override~
+
+// NPC - Commoner Female - Dark Blue (DD5E)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Dark_Blue~ UNLESS ~DD_NPC_Commoner_Female_Dark_Blue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Dark Blue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Dark Blue~  ~override~
+
+// NPC - Commoner Female - Dark Green (DD3X)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Dark_Green~ UNLESS ~DD_NPC_Commoner_Female_Dark_Green$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Dark Green.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Dark Green~  ~override~
+
+// NPC - Commoner Female - Dark Green Dress (DD5G)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Dark_Green_Dress~ UNLESS ~DD_NPC_Commoner_Female_Dark_Green_Dress$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Dark Green Dress.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Dark Green Dress~  ~override~
+
+// NPC - Commoner Female - Dark Hood (DD4K)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Dark_Hood~ UNLESS ~DD_NPC_Commoner_Female_Dark_Hood$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Dark Hood.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Dark Hood~  ~override~
+
+// NPC - Commoner Female - Green Dress (DD4M)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Green_Dress~ UNLESS ~DD_NPC_Commoner_Female_Green_Dress$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Green Dress.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Green Dress~  ~override~
+
+// NPC - Commoner Female - Green Skirt (DD5F)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Green_Skirt~ UNLESS ~DD_NPC_Commoner_Female_Green_Skirt$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Green Skirt.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Green Skirt~  ~override~
+
+// NPC - Commoner Female - Grey (DD3V)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Grey~ UNLESS ~DD_NPC_Commoner_Female_Grey$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Grey.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Grey~  ~override~
+
+// NPC - Commoner Female - Grey and Blue (DD4X)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Grey_and_Blue~ UNLESS ~DD_NPC_Commoner_Female_Grey_and_Blue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Grey and Blue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Grey and Blue~  ~override~
+
+// NPC - Commoner Female - Purple (DD3E)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Purple~ UNLESS ~DD_NPC_Commoner_Female_Purple$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Purple.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Purple~  ~override~
+
+// NPC - Commoner Female - Purple Skirt (DD4Y)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Purple_Skirt~ UNLESS ~DD_NPC_Commoner_Female_Purple_Skirt$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Purple Skirt.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Purple Skirt~  ~override~
+
+// NPC - Commoner Female - Red (DD3I)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Red~ UNLESS ~DD_NPC_Commoner_Female_Red$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Red.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Red~  ~override~
+
+// NPC - Commoner Female - Teal Dress (DD5J)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Female_Teal_Dress~ UNLESS ~DD_NPC_Commoner_Female_Teal_Dress$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Teal Dress.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Female - Teal Dress~  ~override~
+
+// NPC - Commoner Male - Beige Shirt (DD51)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Beige_Shirt~ UNLESS ~DD_NPC_Commoner_Male_Beige_Shirt$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Beige Shirt.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Beige Shirt~  ~override~
+
+// NPC - Commoner Male - Blue Coat (DD4O)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Blue_Coat~ UNLESS ~DD_NPC_Commoner_Male_Blue_Coat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Blue Coat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Blue Coat~  ~override~
+
+// NPC - Commoner Male - Blue Trousers (DD5B)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Blue_Trousers~ UNLESS ~DD_NPC_Commoner_Male_Blue_Trousers$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Blue Trousers.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Blue Trousers~  ~override~
+
+// NPC - Commoner Male - Blue Tunic (DD4U)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Blue_Tunic~ UNLESS ~DD_NPC_Commoner_Male_Blue_Tunic$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Blue Tunic.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Blue Tunic~  ~override~
+
+// NPC - Commoner Male - Blue Wide Hat (DD5C)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Blue_Wide_Hat~ UNLESS ~DD_NPC_Commoner_Male_Blue_Wide_Hat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Blue Wide Hat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Blue Wide Hat~  ~override~
+
+// NPC - Commoner Male - Blue Wide Hat 02 (DD3D)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Blue_Wide_Hat_02~ UNLESS ~DD_NPC_Commoner_Male_Blue_Wide_Hat_02$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Blue Wide Hat 02.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Blue Wide Hat 02~  ~override~
+
+// NPC - Commoner Male - Brown Apron (DD2Z)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Brown_Apron~ UNLESS ~DD_NPC_Commoner_Male_Brown_Apron$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Brown Apron.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Brown Apron~  ~override~
+
+// NPC - Commoner Male - Brown Coat (DD4H)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Brown_Coat~ UNLESS ~DD_NPC_Commoner_Male_Brown_Coat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Brown Coat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Brown Coat~  ~override~
+
+// NPC - Commoner Male - Brown Vest (DD5D)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Brown_Vest~ UNLESS ~DD_NPC_Commoner_Male_Brown_Vest$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Brown Vest.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Brown Vest~  ~override~
+
+// NPC - Commoner Male - Brown Wide Hat (DD4V)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Brown_Wide_Hat~ UNLESS ~DD_NPC_Commoner_Male_Brown_Wide_Hat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Brown Wide Hat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Brown Wide Hat~  ~override~
+
+// NPC - Commoner Male - Green Apron (DD3K)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Green_Apron~ UNLESS ~DD_NPC_Commoner_Male_Green_Apron$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Green Apron.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Green Apron~  ~override~
+
+// NPC - Commoner Male - Green Coat (DD4N)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Green_Coat~ UNLESS ~DD_NPC_Commoner_Male_Green_Coat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Green Coat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Green Coat~  ~override~
+
+// NPC - Commoner Male - Green Shirt (DD5O)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Green_Shirt~ UNLESS ~DD_NPC_Commoner_Male_Green_Shirt$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Green Shirt.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Green Shirt~  ~override~
+
+// NPC - Commoner Male - Green Trousers (DD4D)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Green_Trousers~ UNLESS ~DD_NPC_Commoner_Male_Green_Trousers$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Green Trousers.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Green Trousers~  ~override~
+
+// NPC - Commoner Male - Green Tunic (DD58)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Green_Tunic~ UNLESS ~DD_NPC_Commoner_Male_Green_Tunic$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Green Tunic.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Green Tunic~  ~override~
+
+// NPC - Commoner Male - Green and Blue (DD5I)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Green_and_Blue~ UNLESS ~DD_NPC_Commoner_Male_Green_and_Blue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Green and Blue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Green and Blue~  ~override~
+
+// NPC - Commoner Male - Green and Purple (DD5A)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Green_and_Purple~ UNLESS ~DD_NPC_Commoner_Male_Green_and_Purple$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Green and Purple.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Green and Purple~  ~override~
+
+// NPC - Commoner Male - Grey (DD3N)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Grey~ UNLESS ~DD_NPC_Commoner_Male_Grey$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Grey.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Grey~  ~override~
+
+// NPC - Commoner Male - Grey Apron (DD3H)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Grey_Apron~ UNLESS ~DD_NPC_Commoner_Male_Grey_Apron$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Grey Apron.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Grey Apron~  ~override~
+
+// NPC - Commoner Male - Grey Tunic (DD59)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Grey_Tunic~ UNLESS ~DD_NPC_Commoner_Male_Grey_Tunic$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Grey Tunic.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Grey Tunic~  ~override~
+
+// NPC - Commoner Male - Grey Wide Hat (DD54)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Grey_Wide_Hat~ UNLESS ~DD_NPC_Commoner_Male_Grey_Wide_Hat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Grey Wide Hat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Grey Wide Hat~  ~override~
+
+// NPC - Commoner Male - Leather (DD48)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Leather~ UNLESS ~DD_NPC_Commoner_Male_Leather$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Leather.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Leather~  ~override~
+
+// NPC - Commoner Male - Long Coat (DD4W)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Long_Coat~ UNLESS ~DD_NPC_Commoner_Male_Long_Coat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Long Coat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Long Coat~  ~override~
+
+// NPC - Commoner Male - Purple Trousers (DD55)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Purple_Trousers~ UNLESS ~DD_NPC_Commoner_Male_Purple_Trousers$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Purple Trousers.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Purple Trousers~  ~override~
+
+// NPC - Commoner Male - Red Shirt (DD50)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Red_Shirt~ UNLESS ~DD_NPC_Commoner_Male_Red_Shirt$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Red Shirt.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Red Shirt~  ~override~
+
+// NPC - Commoner Male - Red Tunic (DD5M)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Red_Tunic~ UNLESS ~DD_NPC_Commoner_Male_Red_Tunic$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Red Tunic.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Red Tunic~  ~override~
+
+// NPC - Commoner Male - Red Vest (DD3O)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Red_Vest~ UNLESS ~DD_NPC_Commoner_Male_Red_Vest$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Red Vest.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Red Vest~  ~override~
+
+// NPC - Commoner Male - Red and Black (DD4C)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Red_and_Black~ UNLESS ~DD_NPC_Commoner_Male_Red_and_Black$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Red and Black.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Red and Black~  ~override~
+
+// NPC - Commoner Male - Red and Blue (DD5H)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Red_and_Blue~ UNLESS ~DD_NPC_Commoner_Male_Red_and_Blue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Red and Blue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Red and Blue~  ~override~
+
+// NPC - Commoner Male - Sleeveless Brown (DD4F)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Sleeveless_Brown~ UNLESS ~DD_NPC_Commoner_Male_Sleeveless_Brown$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Sleeveless Brown.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Sleeveless Brown~  ~override~
+
+// NPC - Commoner Male - Sleeveless Green (DD3R)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Sleeveless_Green~ UNLESS ~DD_NPC_Commoner_Male_Sleeveless_Green$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Sleeveless Green.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Sleeveless Green~  ~override~
+
+// NPC - Commoner Male - White Sleeves (DD53)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_White_Sleeves~ UNLESS ~DD_NPC_Commoner_Male_White_Sleeves$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - White Sleeves.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - White Sleeves~  ~override~
+
+// NPC - Commoner Male - Wide Hat (DD4A)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Commoner_Male_Wide_Hat~ UNLESS ~DD_NPC_Commoner_Male_Wide_Hat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Wide Hat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Commoner Male - Wide Hat~  ~override~
+
+// NPC - Dwarf Girl - Green (DD2V)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Dwarf_Girl_Green~ UNLESS ~DD_NPC_Dwarf_Girl_Green$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Dwarf Girl - Green.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Dwarf Girl - Green~  ~override~
+
+// NPC - Dwarf Girl - Purple (DD2W)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Dwarf_Girl_Purple~ UNLESS ~DD_NPC_Dwarf_Girl_Purple$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Dwarf Girl - Purple.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Dwarf Girl - Purple~  ~override~
+
+// NPC - Elderly Man - Cane (DD37)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Elderly_Man_Cane~ UNLESS ~DD_NPC_Elderly_Man_Cane$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Elderly Man - Cane.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Elderly Man - Cane~  ~override~
+
+// NPC - Elderly Man - Green Cane (DD38)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Elderly_Man_Green_Cane~ UNLESS ~DD_NPC_Elderly_Man_Green_Cane$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Elderly Man - Green Cane.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Elderly Man - Green Cane~  ~override~
+
+// NPC - Elderly Woman - Basket (DD2Y)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Elderly_Woman_Basket~ UNLESS ~DD_NPC_Elderly_Woman_Basket$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Elderly Woman - Basket.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Elderly Woman - Basket~  ~override~
+
+// NPC - Gesturing Man - Brown (DD4J)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Gesturing_Man_Brown~ UNLESS ~DD_NPC_Gesturing_Man_Brown$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Gesturing Man - Brown.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Gesturing Man - Brown~  ~override~
+
+// NPC - Gesturing Man - Dark (DD5R)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Gesturing_Man_Dark~ UNLESS ~DD_NPC_Gesturing_Man_Dark$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Gesturing Man - Dark.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Gesturing Man - Dark~  ~override~
+
+// NPC - Grim Reaper (DD63)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Grim_Reaper~ UNLESS ~DD_NPC_Grim_Reaper$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Grim Reaper.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Grim Reaper~  ~override~
+
+// NPC - Guard - Blue (DD3S)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Guard_Blue~ UNLESS ~DD_NPC_Guard_Blue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Guard - Blue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Guard - Blue~  ~override~
+
+// NPC - Guard - Blue Armor (DD4B)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Guard_Blue_Armor~ UNLESS ~DD_NPC_Guard_Blue_Armor$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Guard - Blue Armor.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Guard - Blue Armor~  ~override~
+
+// NPC - Guard - Blue and Yellow (DD4Q)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Guard_Blue_and_Yellow~ UNLESS ~DD_NPC_Guard_Blue_and_Yellow$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Guard - Blue and Yellow.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Guard - Blue and Yellow~  ~override~
+
+// NPC - Guard - Brown (DD3T)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Guard_Brown~ UNLESS ~DD_NPC_Guard_Brown$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Guard - Brown.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Guard - Brown~  ~override~
+
+// NPC - Guard - Olive (DD3Q)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Guard_Olive~ UNLESS ~DD_NPC_Guard_Olive$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Guard - Olive.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Guard - Olive~  ~override~
+
+// NPC - Guard - Purple (DD3P)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Guard_Purple~ UNLESS ~DD_NPC_Guard_Purple$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Guard - Purple.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Guard - Purple~  ~override~
+
+// NPC - Kneeling Man (DD4R)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Kneeling_Man~ UNLESS ~DD_NPC_Kneeling_Man$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Kneeling Man.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Kneeling Man~  ~override~
+
+// NPC - Mage - Blue Robe (DD3C)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Mage_Blue_Robe~ UNLESS ~DD_NPC_Mage_Blue_Robe$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Mage - Blue Robe.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Mage - Blue Robe~  ~override~
+
+// NPC - Mage - Dark Robe (DD3G)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Mage_Dark_Robe~ UNLESS ~DD_NPC_Mage_Dark_Robe$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Mage - Dark Robe.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Mage - Dark Robe~  ~override~
+
+// NPC - Mage - Multicolored Robe (DD3B)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Mage_Multicolored_Robe~ UNLESS ~DD_NPC_Mage_Multicolored_Robe$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Mage - Multicolored Robe.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Mage - Multicolored Robe~  ~override~
+
+// NPC - Mage - Purple (DD42)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Mage_Purple~ UNLESS ~DD_NPC_Mage_Purple$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Mage - Purple.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Mage - Purple~  ~override~
+
+// NPC - Merchant - Tray (DD41)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Merchant_Tray~ UNLESS ~DD_NPC_Merchant_Tray$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Merchant - Tray.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Merchant - Tray~  ~override~
+
+// NPC - Monk - Beige (DD46)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Monk_Beige~ UNLESS ~DD_NPC_Monk_Beige$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Monk - Beige.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Monk - Beige~  ~override~
+
+// NPC - Monk - Blue (DD56)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Monk_Blue~ UNLESS ~DD_NPC_Monk_Blue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Monk - Blue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Monk - Blue~  ~override~
+
+// NPC - Monk - Grey (DD5P)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Monk_Grey~ UNLESS ~DD_NPC_Monk_Grey$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Monk - Grey.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Monk - Grey~  ~override~
+
+// NPC - Monk - White (DD5L)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Monk_White~ UNLESS ~DD_NPC_Monk_White$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Monk - White.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Monk - White~  ~override~
+
+// NPC - Nobleman - Dark Coat (DD4S)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Nobleman_Dark_Coat~ UNLESS ~DD_NPC_Nobleman_Dark_Coat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Nobleman - Dark Coat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Nobleman - Dark Coat~  ~override~
+
+// NPC - Nobleman - Gold Coat (DD4T)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Nobleman_Gold_Coat~ UNLESS ~DD_NPC_Nobleman_Gold_Coat$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Nobleman - Gold Coat.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Nobleman - Gold Coat~  ~override~
+
+// NPC - Nobleman - Purple (DD44)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Nobleman_Purple~ UNLESS ~DD_NPC_Nobleman_Purple$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Nobleman - Purple.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Nobleman - Purple~  ~override~
+
+// NPC - Noblewoman - Blue (DD3L)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Noblewoman_Blue~ UNLESS ~DD_NPC_Noblewoman_Blue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Noblewoman - Blue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Noblewoman - Blue~  ~override~
+
+// NPC - Noblewoman - Green (DD3M)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Noblewoman_Green~ UNLESS ~DD_NPC_Noblewoman_Green$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Noblewoman - Green.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Noblewoman - Green~  ~override~
+
+// NPC - Noblewoman - Purple (DD35)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Noblewoman_Purple~ UNLESS ~DD_NPC_Noblewoman_Purple$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Noblewoman - Purple.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Noblewoman - Purple~  ~override~
+
+// NPC - Noblewoman - Red (DD2X)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Noblewoman_Red~ UNLESS ~DD_NPC_Noblewoman_Red$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Noblewoman - Red.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Noblewoman - Red~  ~override~
+
+// NPC - Officer - Cane (DD45)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Officer_Cane~ UNLESS ~DD_NPC_Officer_Cane$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Officer - Cane.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Officer - Cane~  ~override~
+
+// NPC - Officer - Red and Black (DD57)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Officer_Red_and_Black~ UNLESS ~DD_NPC_Officer_Red_and_Black$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Officer - Red and Black.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Officer - Red and Black~  ~override~
+
+// NPC - Reader (DD36)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Reader~ UNLESS ~DD_NPC_Reader$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Reader.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Reader~  ~override~
+
+// NPC - Scythe Worker (DD31)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Scythe_Worker~ UNLESS ~DD_NPC_Scythe_Worker$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Scythe Worker.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Scythe Worker~  ~override~
+
+// NPC - Spear Bearer (DD4E)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Spear_Bearer~ UNLESS ~DD_NPC_Spear_Bearer$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Spear Bearer.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Spear Bearer~  ~override~
+
+// NPC - Staff Bearer - Green (DD34)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Staff_Bearer_Green~ UNLESS ~DD_NPC_Staff_Bearer_Green$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Staff Bearer - Green.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Staff Bearer - Green~  ~override~
+
+// NPC - Staff Bearer - Red and Gold (DD47)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Staff_Bearer_Red_and_Gold~ UNLESS ~DD_NPC_Staff_Bearer_Red_and_Gold$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Staff Bearer - Red and Gold.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Staff Bearer - Red and Gold~  ~override~
+
+// NPC - Swordsman - Blue (DD4Z)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Swordsman_Blue~ UNLESS ~DD_NPC_Swordsman_Blue$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Swordsman - Blue.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Swordsman - Blue~  ~override~
+
+// NPC - Swordsman - Blue and Silver (DD5S)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Swordsman_Blue_and_Silver~ UNLESS ~DD_NPC_Swordsman_Blue_and_Silver$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Swordsman - Blue and Silver.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Swordsman - Blue and Silver~  ~override~
+
+// NPC - Swordsman - Red and Silver (DD5T)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Swordsman_Red_and_Silver~ UNLESS ~DD_NPC_Swordsman_Red_and_Silver$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Swordsman - Red and Silver.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Swordsman - Red and Silver~  ~override~
+
+// NPC - Vampire - White (DD6Q)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Vampire_White~ UNLESS ~DD_NPC_Vampire_White$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Vampire - White.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Vampire - White~  ~override~
+
+// NPC - Violinist (DD5Q)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Violinist~ UNLESS ~DD_NPC_Violinist$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Violinist.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Violinist~  ~override~
+
+// NPC - Water Carrier (DD3Y)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Water_Carrier~ UNLESS ~DD_NPC_Water_Carrier$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Water Carrier.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Water Carrier~  ~override~
+
+// NPC - Wood Carrier (DD43)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Wood_Carrier~ UNLESS ~DD_NPC_Wood_Carrier$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Wood Carrier.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Wood Carrier~  ~override~
+
+// NPC - Woodcutter - Axe (DD40)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Woodcutter_Axe~ UNLESS ~DD_NPC_Woodcutter_Axe$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Woodcutter - Axe.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Woodcutter - Axe~  ~override~
+
+// NPC - Worker - Bucket (DD3U)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Worker_Bucket~ UNLESS ~DD_NPC_Worker_Bucket$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Worker - Bucket.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Worker - Bucket~  ~override~
+
+// NPC - Worker - Green (DD30)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Worker_Green~ UNLESS ~DD_NPC_Worker_Green$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Worker - Green.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Worker - Green~  ~override~
+
+// NPC - Worker - Green Vest (DD33)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Worker_Green_Vest~ UNLESS ~DD_NPC_Worker_Green_Vest$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Worker - Green Vest.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Worker - Green Vest~  ~override~
+
+// NPC - Worker - Green and Yellow (DD32)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Worker_Green_and_Yellow~ UNLESS ~DD_NPC_Worker_Green_and_Yellow$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Worker - Green and Yellow.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Worker - Green and Yellow~  ~override~
+
+// NPC - Worker - Sleeveless (DD39)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Worker_Sleeveless~ UNLESS ~DD_NPC_Worker_Sleeveless$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Worker - Sleeveless.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Worker - Sleeveless~  ~override~
+
+// NPC - Worker - Suspenders (DD3A)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xC000 slotMax = 0xCFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_NPC_Worker_Suspenders~ UNLESS ~DD_NPC_Worker_Suspenders$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Worker - Suspenders.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Npcs/NPC - Worker - Suspenders~  ~override~
+
