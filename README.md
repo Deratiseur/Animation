@@ -23,9 +23,9 @@
 
 A pack of monster and other animations converted to the Infinity Engine format. It includes:
 
-- 43 animations from Arcanum.
-- 149 animations from Diablo II (including traps, destructible walls, monster spawners and a turret).
-- 272 animations from Divine Divinity.
+- 46 animations from Arcanum.
+- 150 animations from Diablo II (including traps, destructible walls, monster spawners and a turret).
+- 275 animations from Divine Divinity.
 
 The animations include each creature's original sounds whenever available and are installed dynamically to ensure compatibility with other mods, provided enough free animation slots are available.
 
@@ -39,9 +39,9 @@ The animations include each creature's original sounds whenever available and ar
 
 Pack d'animations de monstres et d'autres éléments converties au format des jeux utilisant l'Infinity Engine. Il comprend :
 
-- 43 animations issues d'Arcanum.
-- 149 animations issues de Diablo II (dont des pièges, des murs destructibles, des générateurs de monstres et une tourelle).
-- 272 animations issues de Divine Divinity.
+- 46 animations issues d'Arcanum.
+- 150 animations issues de Diablo II (dont des pièges, des murs destructibles, des générateurs de monstres et une tourelle).
+- 275 animations issues de Divine Divinity.
 
 Les animations sont accompagnées des sons d'origine de chaque créature lorsqu'ils sont disponibles et s'installent dynamiquement afin d'assurer leur compatibilité avec les autres mods, dans la limite des emplacements d'animation disponibles.
 
