@@ -842,6 +842,18 @@ CLEAR_IDS_MAP
 COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Guard - Halberd.ini~ ~override/%hexNumber%.ini~
 COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Guard - Halberd~  ~override~
 
+// Guard - Grey Halberdier (DD1D)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Guard_Grey_Halberdier~ UNLESS ~DD_Guard_Grey_Halberdier$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Guard - Grey Halberdier.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Guard - Grey Halberdier~  ~override~
+
 // Guard - Sword (DD19)
 LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
 ACTION_IF (slot <= 0) BEGIN
@@ -889,6 +901,18 @@ APPEND ~animate.ids~ ~0x%hexNumber% DD_Knight_Black~ UNLESS ~DD_Knight_Black$~
 CLEAR_IDS_MAP
 COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Knight - Black.ini~ ~override/%hexNumber%.ini~
 COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Knight - Black~  ~override~
+
+// Knight - Blue Cape (DD1J)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Knight_Blue_Cape~ UNLESS ~DD_Knight_Blue_Cape$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Knight - Blue Cape.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Knight - Blue Cape~  ~override~
 
 // Knight - Golden (DD1H)
 LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
@@ -1141,6 +1165,18 @@ APPEND ~animate.ids~ ~0x%hexNumber% DD_Paladin~ UNLESS ~DD_Paladin$~
 CLEAR_IDS_MAP
 COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Paladin.ini~ ~override/%hexNumber%.ini~
 COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Paladin~  ~override~
+
+// Paladin - Blue and Gold (DD21)
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% DD_Paladin_Blue_and_Gold~ UNLESS ~DD_Paladin_Blue_and_Gold$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Paladin - Blue and Gold.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Divine Divinity/Humanoids/Paladin - Blue and Gold~  ~override~
 
 // Rogue (DD23)
 LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xEFFF RET slot END

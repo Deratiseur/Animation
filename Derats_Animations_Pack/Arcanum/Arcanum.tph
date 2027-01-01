@@ -11,7 +11,7 @@ END
 LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
 APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Boar~ UNLESS ~Arcanum_Boar$~
 CLEAR_IDS_MAP
-COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Boar.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/boar.ini~ ~override/%hexNumber%.ini~
 COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Boar~  ~override~
 
 //Bunny (of Caerbannog)
@@ -58,7 +58,7 @@ END
 LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
 APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Pig~ UNLESS ~Arcanum_Pig$~
 CLEAR_IDS_MAP
-COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Pig.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/pig.ini~ ~override/%hexNumber%.ini~
 COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Pig~  ~override~
 
 //Sheep
@@ -70,7 +70,7 @@ END
 LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
 APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Sheep~ UNLESS ~Arcanum_Sheep$~
 CLEAR_IDS_MAP
-COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Sheep.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/sheep.ini~ ~override/%hexNumber%.ini~
 COPY ~Derats_Animations_Pack/Arcanum/Farm Animals/Sheep~  ~override~
 
 
@@ -99,7 +99,7 @@ END
 LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
 APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_feline_brown~ UNLESS ~Arcanum_feline_brown$~
 CLEAR_IDS_MAP
-COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Feline - Brown.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Feline - brown.ini~ ~override/%hexNumber%.ini~
 COPY ~Derats_Animations_Pack/Arcanum/Wilds Beasts/Feline - Brown~  ~override~
 
 //Feline - grey
@@ -213,7 +213,7 @@ LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
 APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Mummy~ UNLESS ~Arcanum_Mummy$~
 CLEAR_IDS_MAP
 COPY ~Derats_Animations_Pack/Arcanum/Undead/mummy.ini~ ~override/%hexNumber%.ini~
-COPY ~Derats_Animations_Pack/Arcanum/Undead/mummy~  ~override~
+COPY ~Derats_Animations_Pack/Arcanum/Undead/Mummy~  ~override~
 
 //Skeleton
 LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
@@ -224,7 +224,7 @@ END
 LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
 APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Skeleton~ UNLESS ~Arcanum_Skeleton$~
 CLEAR_IDS_MAP
-COPY ~Derats_Animations_Pack/Arcanum/Undead/Skeleton.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Undead/skeleton.ini~ ~override/%hexNumber%.ini~
 COPY ~Derats_Animations_Pack/Arcanum/Undead/Skeleton~  ~override~
 
 //Zombie
@@ -254,7 +254,7 @@ LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
 APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Air_elemental~ UNLESS ~Arcanum_Air_elemental$~
 CLEAR_IDS_MAP
 COPY ~Derats_Animations_Pack/Arcanum/Elementals/Air elemental.ini~ ~override/%hexNumber%.ini~
-COPY ~Derats_Animations_Pack/Arcanum/Elementals/Air elemental~  ~override~
+COPY ~Derats_Animations_Pack/Arcanum/Elementals/Air Elemental~  ~override~
 
 //Fire Elemental
 LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
@@ -288,7 +288,7 @@ END
 LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
 APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Stone_Golem~ UNLESS ~Arcanum_Stone_Golem$~
 CLEAR_IDS_MAP
-COPY ~Derats_Animations_Pack/Arcanum/Elementals/Stone golem.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Elementals/Stone Golem.ini~ ~override/%hexNumber%.ini~
 COPY ~Derats_Animations_Pack/Arcanum/Elementals/Stone golem~  ~override~
 
 //Swamp Giant
@@ -412,8 +412,8 @@ END
 LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
 APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_werewolf~ UNLESS ~Arcanum_werewolf$~
 CLEAR_IDS_MAP
-COPY ~Derats_Animations_Pack/Arcanum/Humanoids/werewolf.ini~ ~override/%hexNumber%.ini~
-COPY ~Derats_Animations_Pack/Arcanum/Humanoids/werewolf~  ~override~
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Werewolf.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Humanoids/Werewolf~  ~override~
 
 
 ////////////////////////////////////////////////////
@@ -452,7 +452,7 @@ END
 LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
 APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_spider~ UNLESS ~Arcanum_spider$~
 CLEAR_IDS_MAP
-COPY ~Derats_Animations_Pack/Arcanum/Monsters/spider.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Spider.ini~ ~override/%hexNumber%.ini~
 COPY ~Derats_Animations_Pack/Arcanum/Monsters/Spider~  ~override~
 
 //Spider Woman
@@ -541,3 +541,38 @@ APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Mechanical_spider~ UNLESS ~Arcanum_M
 CLEAR_IDS_MAP
 COPY ~Derats_Animations_Pack/Arcanum/Monsters/Mechanical spider.ini~ ~override/%hexNumber%.ini~
 COPY ~Derats_Animations_Pack/Arcanum/Monsters/Mechanical spider~  ~override~
+
+//Mechanical spider - Grey
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Mechanical_spider_Grey~ UNLESS ~Arcanum_Mechanical_spider_Grey$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Mechanical spider - Grey.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Mechanical spider - Grey~  ~override~
+
+
+//Mechanical spider - Red
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Mechanical_spider_Red~ UNLESS ~Arcanum_Mechanical_spider_Red$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Mechanical spider - Red.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Mechanical spider - Red~  ~override~
+
+
+//Mechanical spider - Yellow
+LAF FIND_FREE_ANIM_SLOT INT_VAR slotMin = 0xE000 slotMax = 0xefff RET slot END
+ACTION_IF (slot <= 0) BEGIN
+  FAIL @9999
+END
+LAF TO_HEX_NUMBER INT_VAR value = slot minDigits = 4 RET hexNumber END
+APPEND ~animate.ids~ ~0x%hexNumber% Arcanum_Mechanical_spider_Yellow~ UNLESS ~Arcanum_Mechanical_spider_Yellow$~
+CLEAR_IDS_MAP
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Mechanical spider - Yellow.ini~ ~override/%hexNumber%.ini~
+COPY ~Derats_Animations_Pack/Arcanum/Monsters/Mechanical spider - Yellow~  ~override~
